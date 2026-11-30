@@ -13,6 +13,8 @@ const umami = idUmami(process.env.AI_RADAR_UMAMI_ID);
 
 export default defineConfig(({ mode }) => ({
   base: './',
+  // l'indirizzo pubblico del sito anche nell'app, che ne ricava il repository a cui mandare le segnalazioni: una copia non punta all'originale
+  define: { __INDIRIZZO_BASE__: JSON.stringify(indirizzoBase(process.env.AI_RADAR_BASE_URL)) },
   plugins: [
     svelte(),
     imagetools(),

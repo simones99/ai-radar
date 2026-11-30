@@ -3,6 +3,8 @@
 // Ogni pagina è HTML statico, senza JavaScript, sul foglio di stile della home: token, font e testata hanno una sola fonte.
 import { ICONA } from './icona';
 import { RIGA_SUL_CONTATORE } from './text/contatore';
+import { RIGA_SEGNALA } from './text/fonti';
+import { moduloSegnala } from './text/repository';
 import { LICENZE } from './tiles/cite';
 
 /** Da dove viene un dato: il nome, l'indirizzo se c'è e la licenza con cui si riusa. */
@@ -55,6 +57,15 @@ export const inLink = (href: string | null, html: string): string => (href ? `<a
 /** La riga sul contatore delle visite, per il piè di pagina di una pagina che vede la radice del sito in radice: il link porta alla pagina Privacy, nella stessa scheda. */
 export const rigaSulContatore = (radice: string): string =>
   `<p class="ed-nota">${esc(RIGA_SUL_CONTATORE.testo)} ${inLink(`${radice}${RIGA_SUL_CONTATORE.link.percorso}`, esc(RIGA_SUL_CONTATORE.link.testo))}</p>`;
+
+/**
+ * La riga che porta al modulo «Un numero non torna» del repository che pubblica il sito, come in fondo a Stato delle fonti nell'app:
+ * c'è anche senza JavaScript. Con un indirizzo da cui non si ricava il repository la riga non c'è, invece di portare a quello originale.
+ */
+export function rigaSegnala(indirizzoBase: string): string {
+  const modulo = moduloSegnala(indirizzoBase);
+  return modulo ? `<p class="ed-nota">${esc(RIGA_SEGNALA.domanda)} ${linkEsterno(modulo, RIGA_SEGNALA.link)}${esc(RIGA_SEGNALA.coda)}</p>` : '';
+}
 
 export function rigaFonti(fonti: Fonte[]): string {
   if (!fonti.length) return '';
@@ -147,7 +158,7 @@ ${opzioni.linkAlleEdizioni ? `${linkAlFeed(opzioni.indirizzoBase)}\n` : ''}<link
 <main id="contenuto" tabindex="-1">
 ${o.corpo}
 </main>
-<footer><p class="ed-nota">Il progetto non è affiliato a nessuna delle fonti.</p>${opzioni.conLaRigaSulContatore ? `\n${rigaSulContatore(o.radice)}` : ''}</footer>
+<footer><p class="ed-nota">Il progetto non è affiliato a nessuna delle fonti.</p>${[rigaSegnala(opzioni.indirizzoBase), opzioni.conLaRigaSulContatore ? rigaSulContatore(o.radice) : ''].filter(Boolean).map((riga) => `\n${riga}`).join('')}</footer>
 </div>
 </body>
 </html>

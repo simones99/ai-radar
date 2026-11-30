@@ -6,7 +6,9 @@ Our World in Data pubblica in CC BY 4.0, ma i dati restano dei produttori origin
 
 ## Un numero che non torna
 
-Ogni numero si può ricontrollare sulla sua fonte. Se non corrisponde, la sezione *Stato delle fonti*, in fondo all'app, porta con «Segnalalo su GitHub» al modello di issue [«Un numero non torna»](https://github.com/simones99/ai-radar/issues/new?template=un-numero-non-torna.yml). Il modello chiede tre cose, tutte obbligatorie: la card, il numero visto, con la sua unità e il periodo, e la fonte controllata, con il link e il numero trovato lì. Il modello sta in `.github/ISSUE_TEMPLATE/un-numero-non-torna.yml`, e il suo elenco delle card segue le etichette di `web/src/lib/tiles/registry.ts`: una card nuova o rinominata va anche lì, e un test lo controlla. Il link dell'app usa l'indirizzo delle issue di `TITOLARE` in `web/src/lib/text/privacy.ts`, quindi una copia del progetto che lo cambia riceve le segnalazioni nel proprio repository.
+Ogni numero si può ricontrollare sulla sua fonte. Se non corrisponde, «Segnalalo su GitHub» porta al modello di issue [«Un numero non torna»](https://github.com/simones99/ai-radar/issues/new?template=un-numero-non-torna.yml). Il link sta in fondo alla sezione *Stato delle fonti* dell'app e in fondo a ogni pagina statica: home in chiaro, edizioni, pagine delle competenze e Privacy, quindi c'è anche senza JavaScript. Il modello chiede tre cose, tutte obbligatorie: la card, il numero visto, con la sua unità e il periodo, e la fonte controllata, con il link e il numero trovato lì.
+
+Il modello sta in `.github/ISSUE_TEMPLATE/un-numero-non-torna.yml`, e il suo elenco delle card segue le etichette di `web/src/lib/tiles/registry.ts`: una card nuova o rinominata va anche lì, e un test lo controlla. Il repository a cui il link porta si ricava dall'indirizzo base, come il workflow fa al contrario (`web/src/lib/text/repository.ts`): una copia su GitHub Pages riceve le segnalazioni nel proprio repository senza cambiare niente. Con un dominio proprio il repository non si ricava, e il link non c'è.
 
 ## Codice, font e foto
 

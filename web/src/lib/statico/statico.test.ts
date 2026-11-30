@@ -609,6 +609,36 @@ describe('la pagina Privacy', () => {
 });
 
 // lo script e la riga nascono dallo stesso ID, sulla stessa mappa
+// chi legge un'edizione o la pagina di una competenza, anche senza JavaScript, ha lo stesso posto dell'app per dire che un numero non torna
+describe('la riga per segnalare un numero', () => {
+  const tutto: ContenutoStatico = { edizioni: [edizione], dataset: d };
+  const RIGA = 'Un numero non torna con la sua fonte? Segnalalo su GitHub, con la card, il numero e la fonte che hai controllato.';
+  // un sito su GitHub Pages: il modulo è nel repository che lo pubblica, non nell'originale
+  const SU_GITHUB = 'https://altro-utente.github.io/altro-radar/';
+  const MODULO = 'https://github.com/altro-utente/altro-radar/issues/new?template=un-numero-non-torna.yml';
+  const righe = (doc: Document) => within(piede(doc)).queryAllByText(/Un numero non torna/);
+
+  it('ogni pagina statica, home in chiaro e pagina Privacy comprese, ha in fondo la riga, con il link al modulo del repository in un’altra scheda', () => {
+    for (const idUmami of [ID, null]) {
+      const file = filePubblici(tutto, { ...opzioni, indirizzoBase: SU_GITHUB, idUmami });
+      expect(Object.keys(file)).toEqual(expect.arrayContaining(['index.html', PAGINA, 'edizioni/index.html', 'competenze/index.html', 'competenze/mcp/index.html']));
+      for (const [percorso, doc] of pagine(file)) {
+        const riga = righe(doc);
+        expect(riga, percorso).toHaveLength(1);
+        expect(pulito(riga[0].textContent), percorso).toBe(RIGA);
+        const link = within(riga[0]).getAllByRole('link', { hidden: true });
+        expect(link.map((a) => [pulito(a.textContent), a.getAttribute('href'), a.getAttribute('target')]), percorso).toEqual([['Segnalalo su GitHub', MODULO, '_blank']]);
+      }
+    }
+  });
+
+  it('con un dominio da cui non si ricava il repository la riga non c’è, invece di mandare le segnalazioni all’originale', () => {
+    for (const [percorso, doc] of pagine(filePubblici(tutto, { ...opzioni, indirizzoBase: 'https://esempio.org/ai-radar/', idUmami: ID }))) {
+      expect(righe(doc), percorso).toEqual([]);
+    }
+  });
+});
+
 describe('il contatore delle visite', () => {
   const tutto: ContenutoStatico = { edizioni: [edizione], dataset: d };
 

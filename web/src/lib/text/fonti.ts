@@ -1,6 +1,16 @@
 /** Adzuna chiede di citare The Adzuna API, con il link, ovunque escano i suoi dati: il nome si scrive solo qui. */
 export const ADZUNA = { nome: 'The Adzuna API', url: 'https://www.adzuna.co.uk' } as const;
 
+/**
+ * Le parole della riga che porta al modulo di issue «Un numero non torna» (moduloSegnala in repository.ts): in fondo a Stato delle fonti
+ * nell'app e in fondo a ogni pagina statica.
+ */
+export const RIGA_SEGNALA = {
+  domanda: 'Un numero non torna con la sua fonte?',
+  link: 'Segnalalo su GitHub',
+  coda: ', con la card, il numero e la fonte che hai controllato.',
+} as const;
+
 /** Le fonti dei dati del colophon, nell'ordine in cui si leggono: un elenco solo per l'app e per la home in chiaro. */
 export const FONTI_DEI_DATI: readonly { nome: string; url: string }[] = [
   { nome: 'Epoch AI', url: 'https://epoch.ai/data/ai-models' }, { nome: 'arXiv', url: 'https://arxiv.org' },

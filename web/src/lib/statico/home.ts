@@ -5,7 +5,7 @@ import { cardDellaTesta, porta, settimanaDeiDati, type Edizione, type LinkDellaD
 import { FRASE_DI_APERTURA } from '../text/apertura';
 import { FONTI_DEI_DATI } from '../text/fonti';
 import { dayWith } from '../text/format';
-import { esc, inLink, INDICE_COMPETENZE, linkAlFeed, linkEsterno, rigaSulContatore } from '../pagina';
+import { esc, inLink, INDICE_COMPETENZE, linkAlFeed, linkEsterno, rigaSegnala, rigaSulContatore } from '../pagina';
 
 export interface HomeInChiaro {
   /** L'HTML della home uscito dalla build, con il contenitore vuoto dell'app. */
@@ -58,18 +58,24 @@ ${s.porte.map((p) => cardDellaTesta(p, s.card, verso)).join('\n')}
 </section>`;
 }
 
-/** In fondo, sempre, le fonti dei dati come nel colophon dell'app; con lo script di Umami la riga sul contatore; con almeno un'edizione anche il feed. */
-function fondo(conFeed: boolean, conLaRigaSulContatore: boolean): string {
+interface OpzioniDelFondo { conFeed: boolean; conLaRigaSulContatore: boolean; indirizzoBase: string }
+
+/**
+ * In fondo, sempre, le fonti dei dati come nel colophon dell'app; la riga per segnalare un numero, quando l'indirizzo base dice qual è il repository;
+ * con lo script di Umami la riga sul contatore; con almeno un'edizione anche il feed.
+ */
+function fondo({ conFeed, conLaRigaSulContatore, indirizzoBase }: OpzioniDelFondo): string {
+  const segnala = rigaSegnala(indirizzoBase);
   return `<footer>
 <p class="ed-nota">Dati di ${FONTI_DEI_DATI.map((f) => linkEsterno(f.url, f.nome)).join(', ')}. Il progetto non è affiliato a nessuna delle fonti.</p>
-${conLaRigaSulContatore ? `${rigaSulContatore('')}\n` : ''}${conFeed ? `<p class="ed-nota"><a href="feed.xml">Segui con RSS</a></p>\n` : ''}</footer>`;
+${segnala ? `${segnala}\n` : ''}${conLaRigaSulContatore ? `${rigaSulContatore('')}\n` : ''}${conFeed ? `<p class="ed-nota"><a href="feed.xml">Segui con RSS</a></p>\n` : ''}</footer>`;
 }
 
 /**
  * Il testo della home in chiaro, in ordine: testata, settimana e frase di apertura, le due porte, le card per testa, e in fondo le fonti, il contatore e il feed.
  * Senza dati sulla settimana restano testata, frase e fondo.
  */
-function testoInChiaro(s: SettimanaDeiDati | null, link: Link, { conFeed, conLaRigaSulContatore }: { conFeed: boolean; conLaRigaSulContatore: boolean }): string {
+function testoInChiaro(s: SettimanaDeiDati | null, link: Link, opzioniDelFondo: OpzioniDelFondo): string {
   const verso = versoUnaPagina(link);
   const sezioni = [
     apertura(s, link),
@@ -80,7 +86,7 @@ ${testata(link)}
 <main>
 ${sezioni.join('\n')}
 </main>
-${fondo(conFeed, conLaRigaSulContatore)}
+${fondo(opzioniDelFondo)}
 </div>`;
 }
 
@@ -93,5 +99,5 @@ export function homeInChiaro({ home, dataset, edizioni, indirizzoBase, pagine, c
   const esistono = new Set(pagine);
   const link: Link = (cartella) => (esistono.has(`${cartella}index.html`) ? cartella : null);
   const daRiempire = edizioni.length ? home.replace('</head>', () => `  ${linkAlFeed(indirizzoBase)}\n  </head>`) : home;
-  return daRiempire.replace(CONTENITORE, () => `<div id="app">\n${testoInChiaro(settimanaDeiDati(dataset), link, { conFeed: edizioni.length > 0, conLaRigaSulContatore })}\n</div>`);
+  return daRiempire.replace(CONTENITORE, () => `<div id="app">\n${testoInChiaro(settimanaDeiDati(dataset), link, { conFeed: edizioni.length > 0, conLaRigaSulContatore, indirizzoBase })}\n</div>`);
 }

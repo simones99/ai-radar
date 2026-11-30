@@ -46,6 +46,17 @@ describe('il sito costruito con un altro indirizzo base', () => {
     expect(html).not.toContain('simones99');
   });
 
+  it('chi segnala un numero che non torna arriva al modulo del repository della copia, dalla home e dall’app', () => {
+    const modulo = 'https://github.com/altro-utente/altro-radar/issues/new?template=un-numero-non-torna.yml';
+    const segnala = [...pagina.querySelectorAll('footer a')].find((a) => a.textContent === 'Segnalalo su GitHub');
+    expect(segnala?.getAttribute('href')).toBe(modulo);
+    const script = pagina.querySelector('script[type="module"]')!.getAttribute('src')!;
+    // l'app ricava il modulo dall'indirizzo base che la build le scrive dentro
+    const app = readFileSync(join(cartella, script), 'utf-8');
+    expect(app).toContain(ALTRO_INDIRIZZO);
+    expect(app).not.toContain('simones99');
+  });
+
   it('l’immagine ha un testo alternativo, sta nel sito e misura 1200×630', () => {
     expect(og('image:alt')).toMatch(/AI Radar/);
     const png = readFileSync(join(cartella, og('image')!.slice(ALTRO_INDIRIZZO.length)));

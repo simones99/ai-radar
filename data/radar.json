@@ -1,6 +1,6 @@
 {
  "versione": 2,
- "generato": "2026-11-26",
+ "generato": "2026-11-30",
  "soglie": {
   "slancio": 0.0,
   "domanda": 3.0,
@@ -41,14 +41,14 @@
     "sviluppo",
     "prodotto"
    ],
-   "slancio": 0.5215,
+   "slancio": 0.521,
    "slancio_margine": [
-    0.4571,
-    0.5888
+    0.457,
+    0.5878
    ],
-   "domanda": 34.77,
-   "domanda_it": 47.886,
-   "annunci_it": 520,
+   "domanda": 34.199,
+   "domanda_it": 49.113,
+   "annunci_it": 533,
    "quadrante": "impara-ora",
    "quadrante_calcolato": "impara-ora",
    "quadrante_it": "impara-ora",
@@ -57,17 +57,17 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.4393,
-   "domanda_prec": 28.223,
+   "slancio_prec": 0.4386,
+   "domanda_prec": 28.558,
    "quadrante_prec": "impara-ora",
-   "domanda_prec_it": 39.755,
+   "domanda_prec_it": 38.404,
    "quadrante_prec_it": "impara-ora",
    "segnali": {
     "arxiv": {
-     "variazione": 0.198,
+     "variazione": 0.1961,
      "margine": [
-      0.1457,
-      0.2527
+      0.1448,
+      0.2496
      ],
      "peso": 0.667,
      "mensile": [
@@ -128,21 +128,21 @@
       },
       {
        "mese": "2026-09",
-       "n": 3079,
-       "totale": 16428
+       "n": 3081,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 3768,
-       "totale": 18348
+       "n": 3775,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 1.4543,
+     "variazione": 1.4595,
      "margine": [
-      1.2334,
-      1.6971
+      1.2375,
+      1.7035
      ],
      "peso": 0.333,
      "mensile": [
@@ -203,13 +203,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 17935,
-       "base": 30583
+       "n": 17995,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 25399,
-       "base": 35956
+       "n": 25601,
+       "base": 36161
       }
      ]
     },
@@ -252,19 +252,24 @@
        "data": "2026-11-23",
        "mediana": 35.098,
        "it": 46.468
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 36.189,
+       "it": 48.922
       }
      ],
      "ogni_10mila": {
-      "de": 13.46,
-      "es": 64.19,
-      "fr": 2.81,
-      "gb": 23.25,
-      "it": 47.89,
-      "nl": 10.1,
-      "pl": 46.29,
-      "us": 46.43
+      "de": 13.99,
+      "es": 48.7,
+      "fr": 2.61,
+      "gb": 23.49,
+      "it": 49.11,
+      "nl": 10.99,
+      "pl": 62.69,
+      "us": 44.9
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -292,21 +297,21 @@
      "nome": "Ebony-Vinyl/dsh-our-free-model",
      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
      "descrizione": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there…",
-     "stelle": 87653,
+     "stelle": 91337,
      "creato": "2026-09-24"
     },
     {
-     "nome": "google/elephant-goldfish-model",
-     "url": "https://github.com/google/elephant-goldfish-model",
-     "descrizione": "Open-source plugin for designing and reviewing software with agents",
-     "stelle": 23101,
-     "creato": "2026-09-13"
+     "nome": "yetone/magpie",
+     "url": "https://github.com/yetone/magpie",
+     "descrizione": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+     "stelle": 43649,
+     "creato": "2026-09-23"
     },
     {
      "nome": "BaaRai/ARTEX",
      "url": "https://github.com/BaaRai/ARTEX",
      "descrizione": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-     "stelle": 21372,
+     "stelle": 26626,
      "creato": "2026-10-08"
     }
    ]
@@ -320,14 +325,14 @@
    "ruoli": [
     "sviluppo"
    ],
-   "slancio": 0.9623,
+   "slancio": 0.9637,
    "slancio_margine": [
-    0.6258,
-    1.3684
+    0.6263,
+    1.3711
    ],
-   "domanda": 1.707,
-   "domanda_it": 0.291,
-   "annunci_it": 4,
+   "domanda": 1.951,
+   "domanda_it": 0.231,
+   "annunci_it": 3,
    "quadrante": "prova",
    "quadrante_calcolato": "prova",
    "quadrante_it": "prova",
@@ -336,19 +341,19 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.9545,
-   "domanda_prec": 2.11,
+   "slancio_prec": 0.9536,
+   "domanda_prec": 1.862,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 0.37,
+   "domanda_prec_it": 0.336,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": 0.9362,
+     "variazione": 0.9316,
      "margine": [
-      0.5245,
-      1.4591
+      0.5181,
+      1.4578
      ],
-     "peso": 0.619,
+     "peso": 0.612,
      "mensile": [
       {
        "mese": "2025-10",
@@ -407,23 +412,23 @@
       },
       {
        "mese": "2026-09",
-       "n": 255,
-       "totale": 16428
+       "n": 254,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 391,
-       "totale": 18348
+       "n": 392,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 1.0053,
+     "variazione": 1.0154,
      "margine": [
-      0.4784,
-      1.7199
+      0.4888,
+      1.7281
      ],
-     "peso": 0.381,
+     "peso": 0.388,
      "mensile": [
       {
        "mese": "2025-10",
@@ -482,13 +487,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 1229,
-       "base": 30583
+       "n": 1237,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 1427,
-       "base": 35956
+       "n": 1442,
+       "base": 36161
       }
      ]
     },
@@ -531,19 +536,24 @@
        "data": "2026-11-23",
        "mediana": 1.932,
        "it": 0.088
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 2.416,
+       "it": 0.182
       }
      ],
      "ogni_10mila": {
-      "de": 3.34,
-      "es": 1.06,
-      "fr": 0.65,
-      "gb": 4.24,
-      "it": 0.29,
-      "nl": 2.35,
-      "pl": 0.45,
-      "us": 5.68
+      "de": 3.41,
+      "es": 0.9,
+      "fr": 0.77,
+      "gb": 4.93,
+      "it": 0.23,
+      "nl": 3.0,
+      "pl": 0.63,
+      "us": 6.03
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -571,21 +581,21 @@
      "nome": "ccch1mneyyy/dsh-Go",
      "url": "https://github.com/ccch1mneyyy/dsh-Go",
      "descrizione": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-     "stelle": 32335,
+     "stelle": 35102,
      "creato": "2026-10-25"
     },
     {
      "nome": "kajisho5/ffmpeg-skill",
      "url": "https://github.com/kajisho5/ffmpeg-skill",
      "descrizione": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clo…",
-     "stelle": 11286,
+     "stelle": 12947,
      "creato": "2026-09-03"
     },
     {
      "nome": "microsoft/TokenEconomizer",
      "url": "https://github.com/microsoft/TokenEconomizer",
      "descrizione": "Experience-Driven Black-Box Cost Control for Coding Agents",
-     "stelle": 8128,
+     "stelle": 8271,
      "creato": "2026-10-13"
     }
    ]
@@ -599,35 +609,35 @@
    "ruoli": [
     "sviluppo"
    ],
-   "slancio": 0.6844,
+   "slancio": 0.6932,
    "slancio_margine": [
-    0.3876,
-    1.0446
+    0.3952,
+    1.0548
    ],
-   "domanda": 3.619,
-   "domanda_it": 4.059,
+   "domanda": 3.904,
+   "domanda_it": 4.076,
    "annunci_it": 44,
    "quadrante": "prova",
    "quadrante_calcolato": "impara-ora",
-   "quadrante_it": "impara-ora",
+   "quadrante_it": "prova",
    "quadrante_calcolato_it": "impara-ora",
    "incerto": false,
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
    "slancio_prec": 0.3062,
-   "domanda_prec": 2.571,
+   "domanda_prec": 2.553,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 3.035,
-   "quadrante_prec_it": "impara-ora",
+   "domanda_prec_it": 2.833,
+   "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": -0.0197,
+     "variazione": -0.0056,
      "margine": [
-      -0.2607,
-      0.2999
+      -0.2493,
+      0.3171
      ],
-     "peso": 0.472,
+     "peso": 0.474,
      "mensile": [
       {
        "mese": "2025-10",
@@ -687,22 +697,22 @@
       {
        "mese": "2026-09",
        "n": 45,
-       "totale": 16428
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 44,
-       "totale": 18348
+       "n": 45,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 1.7316,
+     "variazione": 1.7366,
      "margine": [
-      1.0922,
-      2.5665
+      1.0954,
+      2.574
      ],
-     "peso": 0.528,
+     "peso": 0.526,
      "mensile": [
       {
        "mese": "2025-10",
@@ -761,13 +771,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 14129,
-       "base": 30583
+       "n": 14191,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 22429,
-       "base": 35956
+       "n": 22580,
+       "base": 36161
       }
      ]
     },
@@ -810,19 +820,24 @@
        "data": "2026-11-23",
        "mediana": 3.834,
        "it": 3.784
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 4.044,
+       "it": 3.819
       }
      ],
      "ogni_10mila": {
-      "de": 0.87,
-      "es": 13.45,
-      "fr": 1.53,
-      "gb": 3.18,
-      "it": 4.06,
-      "nl": 1.09,
-      "pl": 10.79,
-      "us": 7.12
+      "de": 0.78,
+      "es": 12.25,
+      "fr": 1.2,
+      "gb": 3.73,
+      "it": 4.08,
+      "nl": 1.34,
+      "pl": 12.94,
+      "us": 7.93
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -850,22 +865,22 @@
      "nome": "BaaRai/ARTEX",
      "url": "https://github.com/BaaRai/ARTEX",
      "descrizione": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-     "stelle": 21372,
+     "stelle": 26626,
      "creato": "2026-10-08"
     },
     {
      "nome": "tangency-labs/solidcraft",
      "url": "https://github.com/tangency-labs/solidcraft",
      "descrizione": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-     "stelle": 18374,
+     "stelle": 19274,
      "creato": "2026-10-07"
     },
     {
-     "nome": "KKKKhazix/AIHOT",
-     "url": "https://github.com/KKKKhazix/AIHOT",
-     "descrizione": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
-     "stelle": 11447,
-     "creato": "2026-09-28"
+     "nome": "kajisho5/ffmpeg-skill",
+     "url": "https://github.com/kajisho5/ffmpeg-skill",
+     "descrizione": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clo…",
+     "stelle": 12947,
+     "creato": "2026-09-03"
     }
    ]
   },
@@ -880,14 +895,14 @@
     "prodotto",
     "dati"
    ],
-   "slancio": 0.0275,
+   "slancio": 0.032,
    "slancio_margine": [
-    -0.0485,
-    0.1096
+    -0.0452,
+    0.1153
    ],
-   "domanda": 7.787,
-   "domanda_it": 9.255,
-   "annunci_it": 101,
+   "domanda": 8.162,
+   "domanda_it": 9.495,
+   "annunci_it": 103,
    "quadrante": "impara-ora",
    "quadrante_calcolato": "impara-ora",
    "quadrante_it": "impara-ora",
@@ -896,17 +911,17 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.0451,
-   "domanda_prec": 5.696,
+   "slancio_prec": 0.0476,
+   "domanda_prec": 5.672,
    "quadrante_prec": "impara-ora",
-   "domanda_prec_it": 6.515,
+   "domanda_prec_it": 6.315,
    "quadrante_prec_it": "impara-ora",
    "segnali": {
     "arxiv": {
-     "variazione": -0.3401,
+     "variazione": -0.3422,
      "margine": [
-      -0.4475,
-      -0.2119
+      -0.4499,
+      -0.2135
      ],
      "peso": 0.333,
      "mensile": [
@@ -968,20 +983,20 @@
       {
        "mese": "2026-09",
        "n": 198,
-       "totale": 16428
+       "totale": 16443
       },
       {
        "mese": "2026-10",
        "n": 198,
-       "totale": 18348
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 0.2821,
+     "variazione": 0.2926,
      "margine": [
-      0.1912,
-      0.3799
+      0.1995,
+      0.3929
      ],
      "peso": 0.667,
      "mensile": [
@@ -1042,13 +1057,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 6189,
-       "base": 30583
+       "n": 6240,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 7238,
-       "base": 35956
+       "n": 7326,
+       "base": 36161
       }
      ]
     },
@@ -1091,19 +1106,24 @@
        "data": "2026-11-23",
        "mediana": 7.87,
        "it": 8.977
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 8.406,
+       "it": 9.457
       }
      ],
      "ogni_10mila": {
       "de": 2.01,
-      "es": 23.85,
-      "fr": 1.79,
-      "gb": 6.32,
-      "it": 9.26,
-      "nl": 2.82,
-      "pl": 12.51,
-      "us": 16.84
+      "es": 19.28,
+      "fr": 1.62,
+      "gb": 6.83,
+      "it": 9.5,
+      "nl": 2.71,
+      "pl": 16.14,
+      "us": 18.02
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -1137,22 +1157,22 @@
      "nome": "youngyangyang04/llm-master",
      "url": "https://github.com/youngyangyang04/llm-master",
      "descrizione": "大模型（LLM）全栈学习路线与中文教程🔥：覆盖 Prompt Engineering、RAG、AI Agent、MCP、微调、模型部署、Transformer、AI 编程与大厂面试，从入门到生产实践。",
-     "stelle": 1741,
+     "stelle": 1771,
      "creato": "2026-09-12"
     },
     {
      "nome": "Zleap-AI/SAG-Wiki",
      "url": "https://github.com/Zleap-AI/SAG-Wiki",
      "descrizione": "A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.",
-     "stelle": 1692,
+     "stelle": 1745,
      "creato": "2026-10-18"
     },
     {
-     "nome": "FengZhenfei/carrel",
-     "url": "https://github.com/FengZhenfei/carrel",
-     "descrizione": "Ontology-Augmented Generation for AI agents. ",
-     "stelle": 808,
-     "creato": "2026-09-28"
+     "nome": "himovo/movo",
+     "url": "https://github.com/himovo/movo",
+     "descrizione": "Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.",
+     "stelle": 803,
+     "creato": "2026-09-01"
     }
    ]
   },
@@ -1168,14 +1188,14 @@
     "dati",
     "compliance"
    ],
-   "slancio": 0.9938,
+   "slancio": 1.0038,
    "slancio_margine": [
-    0.7336,
-    1.2929
+    0.7436,
+    1.3027
    ],
-   "domanda": 1.007,
-   "domanda_it": 0.82,
-   "annunci_it": 9,
+   "domanda": 1.131,
+   "domanda_it": 0.968,
+   "annunci_it": 11,
    "quadrante": "prova",
    "quadrante_calcolato": "prova",
    "quadrante_it": "prova",
@@ -1184,19 +1204,19 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.7335,
-   "domanda_prec": 0.613,
+   "slancio_prec": 0.7401,
+   "domanda_prec": 0.594,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 0.473,
+   "domanda_prec_it": 0.425,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": -0.3697,
+     "variazione": -0.3644,
      "margine": [
-      -0.4937,
-      -0.2153
+      -0.4888,
+      -0.2099
      ],
-     "peso": 0.407,
+     "peso": 0.408,
      "mensile": [
       {
        "mese": "2025-10",
@@ -1255,23 +1275,23 @@
       },
       {
        "mese": "2026-09",
-       "n": 117,
-       "totale": 16428
+       "n": 118,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 99,
-       "totale": 18348
+       "n": 100,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 3.4007,
+     "variazione": 3.421,
      "margine": [
-      2.6698,
-      4.2772
+      2.6901,
+      4.2968
      ],
-     "peso": 0.593,
+     "peso": 0.592,
      "mensile": [
       {
        "mese": "2025-10",
@@ -1330,13 +1350,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 1650,
-       "base": 30583
+       "n": 1660,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 2283,
-       "base": 35956
+       "n": 2304,
+       "base": 36161
       }
      ]
     },
@@ -1379,19 +1399,24 @@
        "data": "2026-11-23",
        "mediana": 1.013,
        "it": 0.704
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 1.252,
+       "it": 1.0
       }
      ],
      "ogni_10mila": {
-      "de": 0.27,
-      "es": 3.48,
-      "fr": 0.32,
-      "gb": 1.19,
-      "it": 0.82,
-      "nl": 0.37,
-      "pl": 2.93,
-      "us": 3.27
+      "de": 0.29,
+      "es": 2.73,
+      "fr": 0.26,
+      "gb": 1.29,
+      "it": 0.97,
+      "nl": 0.43,
+      "pl": 3.26,
+      "us": 4.08
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -1425,15 +1450,8 @@
      "nome": "Minglink/dsh-jailbreak-workflow",
      "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
      "descrizione": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness (dsh-workflow-lite 0.11.0): canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-     "stelle": 1269,
+     "stelle": 1317,
      "creato": "2026-11-01"
-    },
-    {
-     "nome": "Continuum-AI-Corp/OrcaReplay",
-     "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
-     "descrizione": "OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent run with any model. Built by the OrcaRouter.ai team.",
-     "stelle": 1221,
-     "creato": "2026-08-29"
     },
     {
      "nome": "xinxuxin/keystone-bench",
@@ -1441,6 +1459,13 @@
      "descrizione": "A clinical decision-evidence benchmark: pull the one fact an answer rests on, and see whether the assistant's action moves with the evidence. Built on HealthBench.",
      "stelle": 1130,
      "creato": "2026-09-07"
+    },
+    {
+     "nome": "NB-Corp/gpt-with-taste",
+     "url": "https://github.com/NB-Corp/gpt-with-taste",
+     "descrizione": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.",
+     "stelle": 958,
+     "creato": "2026-10-12"
     }
    ]
   },
@@ -1454,10 +1479,10 @@
     "sviluppo",
     "dati"
    ],
-   "slancio": 0.2989,
+   "slancio": 0.3057,
    "slancio_margine": [
-    0.1481,
-    0.4697
+    0.1531,
+    0.4784
    ],
    "domanda": 0.361,
    "domanda_it": 0.38,
@@ -1470,19 +1495,19 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.1962,
-   "domanda_prec": 0.269,
+   "slancio_prec": 0.2059,
+   "domanda_prec": 0.275,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 0.296,
+   "domanda_prec_it": 0.29,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": 0.2163,
+     "variazione": 0.2189,
      "margine": [
-      0.0103,
-      0.4644
+      0.0123,
+      0.4676
      ],
-     "peso": 0.443,
+     "peso": 0.448,
      "mensile": [
       {
        "mese": "2025-10",
@@ -1541,23 +1566,23 @@
       },
       {
        "mese": "2026-09",
-       "n": 516,
-       "totale": 16428
+       "n": 519,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 624,
-       "totale": 18348
+       "n": 626,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 0.3686,
+     "variazione": 0.3806,
      "margine": [
-      0.1599,
-      0.6147
+      0.168,
+      0.6319
      ],
-     "peso": 0.557,
+     "peso": 0.552,
      "mensile": [
       {
        "mese": "2025-10",
@@ -1616,13 +1641,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 417,
-       "base": 30583
+       "n": 423,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 524,
-       "base": 35956
+       "n": 529,
+       "base": 36161
       }
      ]
     },
@@ -1665,19 +1690,24 @@
        "data": "2026-11-23",
        "mediana": 0.431,
        "it": 0.44
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 0.309,
+       "it": 0.364
       }
      ],
      "ogni_10mila": {
       "de": 0.02,
-      "es": 0.98,
+      "es": 0.99,
       "fr": 0.1,
       "gb": 0.34,
       "it": 0.38,
-      "nl": 0.05,
+      "nl": 0.0,
       "pl": 0.45,
       "us": 0.67
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -1702,24 +1732,24 @@
    ],
    "in_crescita": [
     {
-     "nome": "Valen-Team/Valen",
-     "url": "https://github.com/Valen-Team/Valen",
-     "descrizione": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX…",
-     "stelle": 939,
-     "creato": "2026-09-23"
-    },
-    {
      "nome": "sous-labs/songe",
      "url": "https://github.com/sous-labs/songe",
      "descrizione": "A training engine for your local model, using your idle compute",
-     "stelle": 888,
+     "stelle": 1170,
      "creato": "2026-11-20"
+    },
+    {
+     "nome": "Valen-Team/Valen",
+     "url": "https://github.com/Valen-Team/Valen",
+     "descrizione": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX…",
+     "stelle": 940,
+     "creato": "2026-09-23"
     },
     {
      "nome": "modelscope/ms-cookbook",
      "url": "https://github.com/modelscope/ms-cookbook",
      "descrizione": "魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型到构建实际应用。",
-     "stelle": 546,
+     "stelle": 550,
      "creato": "2026-09-11"
     }
    ]
@@ -1736,14 +1766,14 @@
     "dati",
     "compliance"
    ],
-   "slancio": -0.2786,
+   "slancio": -0.2789,
    "slancio_margine": [
-    -0.3529,
-    -0.1959
+    -0.353,
+    -0.1963
    ],
-   "domanda": 16.189,
-   "domanda_it": 15.208,
-   "annunci_it": 165,
+   "domanda": 16.369,
+   "domanda_it": 15.273,
+   "annunci_it": 166,
    "quadrante": "consolida",
    "quadrante_calcolato": "consolida",
    "quadrante_it": "consolida",
@@ -1752,17 +1782,17 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": -0.2494,
-   "domanda_prec": 13.658,
+   "slancio_prec": -0.2484,
+   "domanda_prec": 13.806,
    "quadrante_prec": "consolida",
-   "domanda_prec_it": 10.586,
+   "domanda_prec_it": 10.378,
    "quadrante_prec_it": "consolida",
    "segnali": {
     "arxiv": {
-     "variazione": -0.6277,
+     "variazione": -0.6243,
      "margine": [
-      -0.7147,
-      -0.5141
+      -0.7119,
+      -0.51
      ],
      "peso": 0.333,
      "mensile": [
@@ -1823,21 +1853,21 @@
       },
       {
        "mese": "2026-09",
-       "n": 34,
-       "totale": 16428
+       "n": 35,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
        "n": 34,
-       "totale": 18348
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 0.0041,
+     "variazione": -0.001,
      "margine": [
-      -0.086,
-      0.103
+      -0.0905,
+      0.0974
      ],
      "peso": 0.667,
      "mensile": [
@@ -1898,13 +1928,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 2127,
-       "base": 30583
+       "n": 2122,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 2440,
-       "base": 35956
+       "n": 2449,
+       "base": 36161
       }
      ]
     },
@@ -1947,19 +1977,24 @@
        "data": "2026-11-23",
        "mediana": 17.404,
        "it": 14.873
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 16.794,
+       "it": 15.004
       }
      ],
      "ogni_10mila": {
-      "de": 17.98,
-      "es": 33.71,
-      "fr": 4.0,
+      "de": 21.05,
+      "es": 31.1,
+      "fr": 3.45,
       "gb": 7.08,
-      "it": 15.21,
-      "nl": 3.38,
-      "pl": 21.49,
-      "us": 17.17
+      "it": 15.27,
+      "nl": 3.41,
+      "pl": 26.5,
+      "us": 17.46
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -1993,21 +2028,21 @@
      "nome": "google/elephant-goldfish-model",
      "url": "https://github.com/google/elephant-goldfish-model",
      "descrizione": "Open-source plugin for designing and reviewing software with agents",
-     "stelle": 23101,
+     "stelle": 24170,
      "creato": "2026-09-13"
     },
     {
      "nome": "JuneYaooo/rea-video",
      "url": "https://github.com/JuneYaooo/rea-video",
      "descrizione": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-     "stelle": 13539,
+     "stelle": 14991,
      "creato": "2026-10-29"
     },
     {
      "nome": "JoasASantos/REA-Prompts",
      "url": "https://github.com/JoasASantos/REA-Prompts",
      "descrizione": "REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program",
-     "stelle": 4430,
+     "stelle": 4512,
      "creato": "2026-10-19"
     }
    ]
@@ -2022,14 +2057,14 @@
     "sviluppo",
     "compliance"
    ],
-   "slancio": 0.0755,
+   "slancio": 0.0855,
    "slancio_margine": [
-    -0.0356,
-    0.1995
+    -0.0262,
+    0.21
    ],
-   "domanda": 0.322,
-   "domanda_it": 1.619,
-   "annunci_it": 18,
+   "domanda": 0.373,
+   "domanda_it": 1.824,
+   "annunci_it": 20,
    "quadrante": "prova",
    "quadrante_calcolato": "prova",
    "quadrante_it": "prova",
@@ -2038,19 +2073,19 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.0011,
-   "domanda_prec": 0.218,
+   "slancio_prec": 0.0054,
+   "domanda_prec": 0.247,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 1.481,
+   "domanda_prec_it": 1.451,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": -0.2378,
+     "variazione": -0.2299,
      "margine": [
-      -0.3377,
-      -0.1228
+      -0.3306,
+      -0.114
      ],
-     "peso": 0.602,
+     "peso": 0.6,
      "mensile": [
       {
        "mese": "2025-10",
@@ -2109,23 +2144,23 @@
       },
       {
        "mese": "2026-09",
-       "n": 147,
-       "totale": 16428
+       "n": 148,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 171,
-       "totale": 18348
+       "n": 173,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 0.8122,
+     "variazione": 0.8181,
      "margine": [
-      0.5243,
-      1.1544
+      0.5311,
+      1.1589
      ],
-     "peso": 0.398,
+     "peso": 0.4,
      "mensile": [
       {
        "mese": "2025-10",
@@ -2184,13 +2219,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 932,
-       "base": 30583
+       "n": 934,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 1123,
-       "base": 35956
+       "n": 1134,
+       "base": 36161
       }
      ]
     },
@@ -2233,19 +2268,24 @@
        "data": "2026-11-23",
        "mediana": 0.401,
        "it": 1.408
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 0.493,
+       "it": 1.819
       }
      ],
      "ogni_10mila": {
-      "de": 0.19,
+      "de": 0.17,
       "es": 0.89,
-      "fr": 0.06,
+      "fr": 0.04,
       "gb": 0.17,
-      "it": 1.62,
-      "nl": 0.21,
-      "pl": 0.86,
-      "us": 0.43
+      "it": 1.82,
+      "nl": 0.23,
+      "pl": 1.04,
+      "us": 0.51
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -2273,21 +2313,21 @@
      "nome": "qybaihe/bla",
      "url": "https://github.com/qybaihe/bla",
      "descrizione": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI re…",
-     "stelle": 6931,
+     "stelle": 7341,
      "creato": "2026-10-25"
     },
     {
      "nome": "N1nEmAn/sapper-v2",
      "url": "https://github.com/N1nEmAn/sapper-v2",
      "descrizione": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Found…",
-     "stelle": 2655,
+     "stelle": 2739,
      "creato": "2026-10-30"
     },
     {
      "nome": "z91772524-ai/pojia-next",
      "url": "https://github.com/z91772524-ai/pojia-next",
      "descrizione": "四个 AI 客户端的内置提示词一键替换：DSH / WorkBuddy / ZCode / Codex。双击即用、可自证、改前备份、一键还原。免装 Python 单文件 exe；激活码在官方群内按公告领取。",
-     "stelle": 1236,
+     "stelle": 1282,
      "creato": "2026-09-17"
     }
    ]
@@ -2302,14 +2342,14 @@
     "prodotto",
     "compliance"
    ],
-   "slancio": -0.2761,
+   "slancio": -0.2765,
    "slancio_margine": [
-    -0.4435,
-    -0.0585
+    -0.4434,
+    -0.0597
    ],
-   "domanda": 2.296,
-   "domanda_it": 0.63,
-   "annunci_it": 7,
+   "domanda": 2.23,
+   "domanda_it": 0.714,
+   "annunci_it": 8,
    "quadrante": "osserva",
    "quadrante_calcolato": "osserva",
    "quadrante_it": "osserva",
@@ -2318,19 +2358,19 @@
    "incerto_perche": "pochi paper (30 al mese) e repository nuovi con andamento irregolare",
    "incerto_it": true,
    "incerto_perche_it": "pochi paper (30 al mese) e repository nuovi con andamento irregolare",
-   "slancio_prec": -0.2237,
-   "domanda_prec": 2.117,
+   "slancio_prec": -0.2252,
+   "domanda_prec": 2.171,
    "quadrante_prec": "osserva",
-   "domanda_prec_it": 0.666,
+   "domanda_prec_it": 0.653,
    "quadrante_prec_it": "osserva",
    "segnali": {
     "arxiv": {
-     "variazione": -0.3943,
+     "variazione": -0.3962,
      "margine": [
-      -0.6051,
-      -0.0711
+      -0.6068,
+      -0.0726
      ],
-     "peso": 0.378,
+     "peso": 0.373,
      "mensile": [
       {
        "mese": "2025-10",
@@ -2390,22 +2430,22 @@
       {
        "mese": "2026-09",
        "n": 31,
-       "totale": 16428
+       "totale": 16443
       },
       {
        "mese": "2026-10",
        "n": 23,
-       "totale": 18348
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": -0.1934,
+     "variazione": -0.1942,
      "margine": [
-      -0.422,
-      0.1257
+      -0.4214,
+      0.1221
      ],
-     "peso": 0.622,
+     "peso": 0.627,
      "mensile": [
       {
        "mese": "2025-10",
@@ -2465,12 +2505,12 @@
       {
        "mese": "2026-09",
        "n": 829,
-       "base": 30583
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 767,
-       "base": 35956
+       "n": 773,
+       "base": 36161
       }
      ]
     },
@@ -2513,19 +2553,24 @@
        "data": "2026-11-23",
        "mediana": 2.014,
        "it": 0.792
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 2.364,
+       "it": 0.637
       }
      ],
      "ogni_10mila": {
-      "de": 0.67,
-      "es": 4.28,
-      "fr": 0.12,
-      "gb": 4.31,
-      "it": 0.63,
-      "nl": 1.41,
-      "pl": 3.18,
+      "de": 0.62,
+      "es": 3.53,
+      "fr": 0.16,
+      "gb": 4.94,
+      "it": 0.71,
+      "nl": 1.66,
+      "pl": 2.8,
       "us": 8.56
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -2553,21 +2598,21 @@
      "nome": "wuyoscar/AISafetyHot",
      "url": "https://github.com/wuyoscar/AISafetyHot",
      "descrizione": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
-     "stelle": 2079,
+     "stelle": 2035,
      "creato": "2026-10-01"
     },
     {
      "nome": "agents-universe/agents-universe",
      "url": "https://github.com/agents-universe/agents-universe",
      "descrizione": "不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文中",
-     "stelle": 1009,
+     "stelle": 1047,
      "creato": "2026-09-10"
     },
     {
      "nome": "Continuum-AI-Corp/Orca-AI-Incident-Archive",
      "url": "https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive",
      "descrizione": "An open database of real-world AI agent incidents.",
-     "stelle": 264,
+     "stelle": 569,
      "creato": "2026-09-18"
     }
    ]
@@ -2582,14 +2627,14 @@
     "dati",
     "compliance"
    ],
-   "slancio": 0.1877,
+   "slancio": 0.1938,
    "slancio_margine": [
-    0.0018,
-    0.4082
+    0.0052,
+    0.4178
    ],
-   "domanda": 2.238,
-   "domanda_it": 0.58,
-   "annunci_it": 7,
+   "domanda": 2.387,
+   "domanda_it": 0.514,
+   "annunci_it": 6,
    "quadrante": "prova",
    "quadrante_calcolato": "prova",
    "quadrante_it": "prova",
@@ -2598,17 +2643,17 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.1534,
-   "domanda_prec": 1.868,
+   "slancio_prec": 0.1606,
+   "domanda_prec": 1.822,
    "quadrante_prec": "osserva",
-   "domanda_prec_it": 1.407,
+   "domanda_prec_it": 1.255,
    "quadrante_prec_it": "osserva",
    "segnali": {
     "arxiv": {
-     "variazione": -0.3349,
+     "variazione": -0.3306,
      "margine": [
-      -0.5718,
-      0.0329
+      -0.5715,
+      0.0458
      ],
      "peso": 0.333,
      "mensile": [
@@ -2669,21 +2714,21 @@
       },
       {
        "mese": "2026-09",
-       "n": 76,
-       "totale": 16428
+       "n": 77,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
        "n": 58,
-       "totale": 18348
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 0.5872,
+     "variazione": 0.5943,
      "margine": [
-      0.3944,
-      0.8067
+      0.4007,
+      0.8145
      ],
      "peso": 0.667,
      "mensile": [
@@ -2744,13 +2789,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 2129,
-       "base": 30583
+       "n": 2143,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 2514,
-       "base": 35956
+       "n": 2537,
+       "base": 36161
       }
      ]
     },
@@ -2793,19 +2838,24 @@
        "data": "2026-11-23",
        "mediana": 2.539,
        "it": 0.44
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 2.333,
+       "it": 0.546
       }
      ],
      "ogni_10mila": {
       "de": 0.67,
-      "es": 7.94,
-      "fr": 0.33,
+      "es": 7.41,
+      "fr": 0.3,
       "gb": 3.67,
-      "it": 0.58,
-      "nl": 1.2,
+      "it": 0.51,
+      "nl": 1.5,
       "pl": 3.27,
-      "us": 7.26
+      "us": 6.72
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -2833,14 +2883,14 @@
      "nome": "hugues31/duckpad",
      "url": "https://github.com/hugues31/duckpad",
      "descrizione": "The data transformation tool the open-source community deserves.",
-     "stelle": 299,
+     "stelle": 298,
      "creato": "2026-10-25"
     },
     {
      "nome": "jddevtime/open-lakehouse-compute-fabric",
      "url": "https://github.com/jddevtime/open-lakehouse-compute-fabric",
      "descrizione": "Open Lakehouse Compute Fabric: an open-source lakehouse platform with Microsoft Fabric Compute Extension.",
-     "stelle": 274,
+     "stelle": 269,
      "creato": "2026-10-12"
     },
     {
@@ -2861,13 +2911,13 @@
    "ruoli": [
     "dati"
    ],
-   "slancio": 1.5725,
+   "slancio": 1.559,
    "slancio_margine": [
-    1.0249,
-    2.2683
+    1.0164,
+    2.2477
    ],
-   "domanda": 0.155,
-   "domanda_it": 0.14,
+   "domanda": 0.166,
+   "domanda_it": 0.187,
    "annunci_it": 2,
    "quadrante": "prova",
    "quadrante_calcolato": "prova",
@@ -2877,17 +2927,17 @@
    "incerto_perche": "pochi paper (28 al mese) e repository nuovi con andamento irregolare",
    "incerto_it": true,
    "incerto_perche_it": "pochi paper (28 al mese) e repository nuovi con andamento irregolare",
-   "slancio_prec": 1.3404,
-   "domanda_prec": 0.115,
+   "slancio_prec": 1.3465,
+   "domanda_prec": 0.101,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 0.142,
+   "domanda_prec_it": 0.109,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": 0.136,
+     "variazione": 0.1316,
      "margine": [
-      -0.322,
-      0.9032
+      -0.3247,
+      0.8961
      ],
      "peso": 0.333,
      "mensile": [
@@ -2949,20 +2999,20 @@
       {
        "mese": "2026-09",
        "n": 22,
-       "totale": 16428
+       "totale": 16443
       },
       {
        "mese": "2026-10",
        "n": 38,
-       "totale": 18348
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 2.8713,
+     "variazione": 2.8483,
      "margine": [
-      2.0159,
-      3.9694
+      2.005,
+      3.9282
      ],
      "peso": 0.667,
      "mensile": [
@@ -3023,13 +3073,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 274,
-       "base": 30583
+       "n": 276,
+       "base": 30714
       },
       {
        "mese": "2026-10",
        "n": 432,
-       "base": 35956
+       "base": 36161
       }
      ]
     },
@@ -3072,19 +3122,24 @@
        "data": "2026-11-23",
        "mediana": 0.132,
        "it": 0.088
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 0.158,
+       "it": 0.182
       }
      ],
      "ogni_10mila": {
       "de": 0.02,
-      "es": 0.47,
-      "fr": 0.17,
+      "es": 0.71,
+      "fr": 0.14,
       "gb": 0.05,
-      "it": 0.14,
+      "it": 0.19,
       "nl": 0.1,
-      "pl": 0.92,
+      "pl": 1.27,
       "us": 0.3
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -3118,14 +3173,14 @@
      "nome": "gogoymh/auto-ontology-mcp",
      "url": "https://github.com/gogoymh/auto-ontology-mcp",
      "descrizione": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.",
-     "stelle": 548,
+     "stelle": 564,
      "creato": "2026-11-06"
     },
     {
      "nome": "chaw1/datakeel",
      "url": "https://github.com/chaw1/datakeel",
      "descrizione": "Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.",
-     "stelle": 346,
+     "stelle": 427,
      "creato": "2026-10-23"
     },
     {
@@ -3147,14 +3202,14 @@
     "sviluppo",
     "dati"
    ],
-   "slancio": -0.5556,
+   "slancio": -0.5559,
    "slancio_margine": [
-    -0.6561,
-    -0.4257
+    -0.6563,
+    -0.4262
    ],
-   "domanda": 2.623,
-   "domanda_it": 3.949,
-   "annunci_it": 44,
+   "domanda": 2.942,
+   "domanda_it": 4.517,
+   "annunci_it": 48,
    "quadrante": "osserva",
    "quadrante_calcolato": "osserva",
    "quadrante_it": "consolida",
@@ -3163,17 +3218,17 @@
    "incerto_perche": "pochi paper (13 al mese)",
    "incerto_it": true,
    "incerto_perche_it": "pochi paper (13 al mese)",
-   "slancio_prec": -0.4648,
-   "domanda_prec": 2.098,
+   "slancio_prec": -0.465,
+   "domanda_prec": 2.1,
    "quadrante_prec": "osserva",
-   "domanda_prec_it": 3.109,
+   "domanda_prec_it": 3.084,
    "quadrante_prec_it": "consolida",
    "segnali": {
     "arxiv": {
-     "variazione": -0.6438,
+     "variazione": -0.6449,
      "margine": [
-      -0.8186,
-      -0.3007
+      -0.8193,
+      -0.3025
      ],
      "peso": 0.333,
      "mensile": [
@@ -3235,20 +3290,20 @@
       {
        "mese": "2026-09",
        "n": 8,
-       "totale": 16428
+       "totale": 16443
       },
       {
        "mese": "2026-10",
        "n": 9,
-       "totale": 18348
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": -0.5036,
+     "variazione": -0.5034,
      "margine": [
-      -0.5873,
-      -0.4029
+      -0.5867,
+      -0.4032
      ],
      "peso": 0.667,
      "mensile": [
@@ -3309,13 +3364,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 496,
-       "base": 30583
+       "n": 498,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 406,
-       "base": 35956
+       "n": 409,
+       "base": 36161
       }
      ]
     },
@@ -3358,19 +3413,24 @@
        "data": "2026-11-23",
        "mediana": 2.638,
        "it": 3.872
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 3.509,
+       "it": 5.547
       }
      ],
      "ogni_10mila": {
-      "de": 1.3,
-      "es": 20.76,
-      "fr": 0.75,
-      "gb": 4.92,
-      "it": 3.95,
+      "de": 1.37,
+      "es": 16.78,
+      "fr": 0.54,
+      "gb": 5.18,
+      "it": 4.52,
       "nl": 0.0,
       "pl": 0.34,
-      "us": 10.84
+      "us": 12.59
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -3404,8 +3464,15 @@
      "nome": "kividbio/kividb",
      "url": "https://github.com/kividbio/kividb",
      "descrizione": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
-     "stelle": 1484,
+     "stelle": 1714,
      "creato": "2026-10-16"
+    },
+    {
+     "nome": "mancingr21-creator/telegram-channel-forwarder-ai",
+     "url": "https://github.com/mancingr21-creator/telegram-channel-forwarder-ai",
+     "descrizione": "Community-built Telegram channel forwarder with AI rewriting, made for Windows",
+     "stelle": 211,
+     "creato": "2026-11-27"
     },
     {
      "nome": "chenkanglin198904/Personal_External_Brain",
@@ -3413,13 +3480,6 @@
      "descrizione": "Not another ChatGPT wrapper. This is a local-first tool that turns your notes, web pages, PDFs and audio/video into a personal knowledge graph — running entirely on your own machine.",
      "stelle": 201,
      "creato": "2026-09-23"
-    },
-    {
-     "nome": "jc4603/telegram-channel-forwarder",
-     "url": "https://github.com/jc4603/telegram-channel-forwarder",
-     "descrizione": "Automated Telegram channel forwarder and content rewriter with zero latency for Windows",
-     "stelle": 153,
-     "creato": "2026-11-15"
     }
    ]
   },
@@ -3433,12 +3493,12 @@
     "sviluppo",
     "prodotto"
    ],
-   "slancio": 0.1644,
+   "slancio": 0.1658,
    "slancio_margine": [
-    -0.0161,
-    0.3781
+    -0.0145,
+    0.3792
    ],
-   "domanda": 7.247,
+   "domanda": 7.21,
    "domanda_it": 2.388,
    "annunci_it": 26,
    "quadrante": "impara-ora",
@@ -3449,17 +3509,17 @@
    "incerto_perche": null,
    "incerto_it": true,
    "incerto_perche_it": "annunci italiani vicini alla soglia (26, la soglia è circa 32)",
-   "slancio_prec": 0.1082,
-   "domanda_prec": 7.002,
+   "slancio_prec": 0.1116,
+   "domanda_prec": 7.109,
    "quadrante_prec": "impara-ora",
-   "domanda_prec_it": 2.602,
+   "domanda_prec_it": 2.597,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": -0.1262,
+     "variazione": -0.1263,
      "margine": [
       -0.2482,
-      0.0156
+      0.0155
      ],
      "peso": 0.667,
      "mensile": [
@@ -3520,21 +3580,21 @@
       },
       {
        "mese": "2026-09",
-       "n": 784,
-       "totale": 16428
+       "n": 788,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 836,
-       "totale": 18348
+       "n": 837,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 1.0677,
+     "variazione": 1.0756,
      "margine": [
-      0.3775,
-      2.1037
+      0.3849,
+      2.1109
      ],
      "peso": 0.333,
      "mensile": [
@@ -3595,13 +3655,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 423,
-       "base": 30583
+       "n": 426,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 568,
-       "base": 35956
+       "n": 573,
+       "base": 36161
       }
      ]
     },
@@ -3644,19 +3704,24 @@
        "data": "2026-11-23",
        "mediana": 7.009,
        "it": 2.464
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 7.453,
+       "it": 2.091
       }
      ],
      "ogni_10mila": {
-      "de": 10.76,
-      "es": 24.29,
-      "fr": 8.44,
-      "gb": 6.05,
+      "de": 11.53,
+      "es": 27.13,
+      "fr": 8.23,
+      "gb": 6.19,
       "it": 2.39,
-      "nl": 4.08,
-      "pl": 4.17,
-      "us": 13.73
+      "nl": 4.04,
+      "pl": 4.73,
+      "us": 14.21
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -3690,21 +3755,21 @@
      "nome": "ARahim3/DigUp",
      "url": "https://github.com/ARahim3/DigUp",
      "descrizione": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
-     "stelle": 6551,
+     "stelle": 6588,
      "creato": "2026-10-08"
     },
     {
      "nome": "Valen-Team/Valen",
      "url": "https://github.com/Valen-Team/Valen",
      "descrizione": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX…",
-     "stelle": 939,
+     "stelle": 940,
      "creato": "2026-09-23"
     },
     {
      "nome": "chipfighter/context-attachment-manager",
      "url": "https://github.com/chipfighter/context-attachment-manager",
      "descrizione": "Keep long, image-heavy Codex and Claude Code chats fast: earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.",
-     "stelle": 823,
+     "stelle": 837,
      "creato": "2026-09-24"
     }
    ]
@@ -3718,14 +3783,14 @@
    "ruoli": [
     "sviluppo"
    ],
-   "slancio": -0.0978,
+   "slancio": -0.1093,
    "slancio_margine": [
-    -0.25,
-    0.0853
+    -0.2604,
+    0.0727
    ],
-   "domanda": 10.967,
-   "domanda_it": 14.294,
-   "annunci_it": 155,
+   "domanda": 10.791,
+   "domanda_it": 14.636,
+   "annunci_it": 156,
    "quadrante": "impara-ora",
    "quadrante_calcolato": "consolida",
    "quadrante_it": "impara-ora",
@@ -3734,17 +3799,17 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.298,
-   "domanda_prec": 9.451,
+   "slancio_prec": 0.3011,
+   "domanda_prec": 9.394,
    "quadrante_prec": "impara-ora",
-   "domanda_prec_it": 11.253,
+   "domanda_prec_it": 10.854,
    "quadrante_prec_it": "impara-ora",
    "segnali": {
     "arxiv": {
-     "variazione": 0.0175,
+     "variazione": -0.0192,
      "margine": [
-      -0.2255,
-      0.3367
+      -0.2549,
+      0.2911
      ],
      "peso": 0.458,
      "mensile": [
@@ -3806,20 +3871,20 @@
       {
        "mese": "2026-09",
        "n": 48,
-       "totale": 16428
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 47,
-       "totale": 18348
+       "n": 45,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": -0.1851,
+     "variazione": -0.1788,
      "margine": [
-      -0.366,
-      0.0475
+      -0.3621,
+      0.057
      ],
      "peso": 0.542,
      "mensile": [
@@ -3880,13 +3945,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 398,
-       "base": 30583
+       "n": 404,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 372,
-       "base": 35956
+       "n": 375,
+       "base": 36161
       }
      ]
     },
@@ -3929,19 +3994,24 @@
        "data": "2026-11-23",
        "mediana": 10.683,
        "it": 12.409
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 10.516,
+       "it": 13.094
       }
      ],
      "ogni_10mila": {
       "de": 5.42,
-      "es": 61.13,
-      "fr": 6.89,
-      "gb": 8.65,
-      "it": 14.29,
-      "nl": 5.46,
-      "pl": 37.06,
-      "us": 13.29
+      "es": 53.31,
+      "fr": 5.75,
+      "gb": 8.77,
+      "it": 14.64,
+      "nl": 5.95,
+      "pl": 46.86,
+      "us": 12.82
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -3975,14 +4045,14 @@
      "nome": "respanai/respan-gateway",
      "url": "https://github.com/respanai/respan-gateway",
      "descrizione": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
-     "stelle": 1071,
+     "stelle": 1153,
      "creato": "2026-09-25"
     },
     {
      "nome": "jwuthri-cloud/Tracely-ai",
      "url": "https://github.com/jwuthri-cloud/Tracely-ai",
      "descrizione": "Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable.",
-     "stelle": 845,
+     "stelle": 844,
      "creato": "2026-10-11"
     },
     {
@@ -4003,12 +4073,12 @@
    "ruoli": [
     "sviluppo"
    ],
-   "slancio": 0.5046,
+   "slancio": 0.5063,
    "slancio_margine": [
-    0.3765,
-    0.6446
+    0.3779,
+    0.6466
    ],
-   "domanda": 0.11,
+   "domanda": 0.14,
    "domanda_it": 0.272,
    "annunci_it": 3,
    "quadrante": "prova",
@@ -4019,17 +4089,17 @@
    "incerto_perche": null,
    "incerto_it": false,
    "incerto_perche_it": null,
-   "slancio_prec": 0.2139,
-   "domanda_prec": 0.085,
+   "slancio_prec": 0.2203,
+   "domanda_prec": 0.117,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 0.213,
+   "domanda_prec_it": 0.186,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": 0.0993,
+     "variazione": 0.0979,
      "margine": [
-      0.0009,
-      0.2074
+      -0.0004,
+      0.2058
      ],
      "peso": 0.667,
      "mensile": [
@@ -4090,21 +4160,21 @@
       },
       {
        "mese": "2026-09",
-       "n": 369,
-       "totale": 16428
+       "n": 371,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
        "n": 445,
-       "totale": 18348
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 1.8186,
+     "variazione": 1.8354,
      "margine": [
-      1.3312,
-      2.4078
+      1.344,
+      2.4298
      ],
      "peso": 0.333,
      "mensile": [
@@ -4165,13 +4235,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 1409,
-       "base": 30583
+       "n": 1423,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 2076,
-       "base": 35956
+       "n": 2094,
+       "base": 36161
       }
      ]
     },
@@ -4214,19 +4284,24 @@
        "data": "2026-11-23",
        "mediana": 0.147,
        "it": 0.264
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 0.176,
+       "it": 0.182
       }
      ],
      "ogni_10mila": {
       "de": 0.03,
       "es": 0.11,
       "fr": 0.04,
-      "gb": 0.2,
+      "gb": 0.18,
       "it": 0.27,
-      "nl": 0.1,
-      "pl": 0.11,
-      "us": 0.21
+      "nl": 0.11,
+      "pl": 0.17,
+      "us": 0.23
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -4254,21 +4329,21 @@
      "nome": "AienTech/dossier",
      "url": "https://github.com/AienTech/dossier",
      "descrizione": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
-     "stelle": 5510,
+     "stelle": 5569,
      "creato": "2026-10-03"
     },
     {
      "nome": "simplexai-labs/linger",
      "url": "https://github.com/simplexai-labs/linger",
      "descrizione": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-desig…",
-     "stelle": 4767,
+     "stelle": 5548,
      "creato": "2026-11-10"
     },
     {
      "nome": "mw00/project-maya",
      "url": "https://github.com/mw00/project-maya",
-     "descrizione": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA and AMD, one da…",
-     "stelle": 3368,
+     "descrizione": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, N…",
+     "stelle": 3564,
      "creato": "2026-10-06"
     }
    ]
@@ -4280,13 +4355,13 @@
    "plurale": false,
    "descrizione": "Modelli che percepiscono e agiscono nel mondo fisico (VLA, world model).",
    "ruoli": [],
-   "slancio": 1.0141,
+   "slancio": 1.0248,
    "slancio_margine": [
-    0.6176,
-    1.5078
+    0.6257,
+    1.522
    ],
-   "domanda": 0.16,
-   "domanda_it": 0.138,
+   "domanda": 0.195,
+   "domanda_it": 0.185,
    "annunci_it": 2,
    "quadrante": "prova",
    "quadrante_calcolato": "prova",
@@ -4296,17 +4371,17 @@
    "incerto_perche": "paper con andamento irregolare e repository nuovi con andamento irregolare",
    "incerto_it": true,
    "incerto_perche_it": "paper con andamento irregolare e repository nuovi con andamento irregolare",
-   "slancio_prec": 1.235,
-   "domanda_prec": 0.105,
+   "slancio_prec": 1.2431,
+   "domanda_prec": 0.108,
    "quadrante_prec": "prova",
-   "domanda_prec_it": 0.296,
+   "domanda_prec_it": 0.29,
    "quadrante_prec_it": "prova",
    "segnali": {
     "arxiv": {
-     "variazione": 0.7072,
+     "variazione": 0.7015,
      "margine": [
-      0.3425,
-      1.1709
+      0.3389,
+      1.1622
      ],
      "peso": 0.667,
      "mensile": [
@@ -4367,21 +4442,21 @@
       },
       {
        "mese": "2026-09",
-       "n": 682,
-       "totale": 16428
+       "n": 681,
+       "totale": 16443
       },
       {
        "mese": "2026-10",
-       "n": 823,
-       "totale": 18348
+       "n": 824,
+       "totale": 18412
       }
      ]
     },
     "github": {
-     "variazione": 1.8033,
+     "variazione": 1.8677,
      "margine": [
-      0.7894,
-      3.3918
+      0.8251,
+      3.5057
      ],
      "peso": 0.333,
      "mensile": [
@@ -4442,13 +4517,13 @@
       },
       {
        "mese": "2026-09",
-       "n": 193,
-       "base": 30583
+       "n": 196,
+       "base": 30714
       },
       {
        "mese": "2026-10",
-       "n": 238,
-       "base": 35956
+       "n": 243,
+       "base": 36161
       }
      ]
     },
@@ -4491,19 +4566,24 @@
        "data": "2026-11-23",
        "mediana": 0.15,
        "it": 0.088
+      },
+      {
+       "data": "2026-11-30",
+       "mediana": 0.148,
+       "it": 0.182
       }
      ],
      "ogni_10mila": {
-      "de": 0.2,
-      "es": 0.42,
-      "fr": 0.06,
-      "gb": 0.18,
-      "it": 0.14,
+      "de": 0.21,
+      "es": 0.3,
+      "fr": 0.02,
+      "gb": 0.28,
+      "it": 0.18,
       "nl": 0.0,
-      "pl": 0.11,
-      "us": 0.6
+      "pl": 0.06,
+      "us": 0.69
      },
-     "data": "2026-11-23"
+     "data": "2026-11-30"
     }
    },
    "per_iniziare": [
@@ -4531,21 +4611,21 @@
      "nome": "cobanov/awesome-fly",
      "url": "https://github.com/cobanov/awesome-fly",
      "descrizione": "A curated list of fruit fly connectome projects: MaleCNS, FlyWire, brain simulations, embodied models, games, and research tools.",
-     "stelle": 761,
+     "stelle": 763,
      "creato": "2026-09-12"
     },
     {
      "nome": "muellerberndt/cadence",
      "url": "https://github.com/muellerberndt/cadence",
-     "descrizione": "A brain that learns from live experience. System 1 by default: perception, memory, plasticity and action. Optional System 2 for self-observation and slow corrections.",
-     "stelle": 643,
+     "descrizione": "Cadence Neural Networks: brains that learn from live experience. System 1 by default: perception, memory, plasticity and action. Optional System 2 for self-observation and slow corrections.",
+     "stelle": 645,
      "creato": "2026-09-07"
     },
     {
      "nome": "eust-w/opengeniemaster",
      "url": "https://github.com/eust-w/opengeniemaster",
      "descrizione": "Open-source embodied agent framework: execution, feedback, and continual improvement",
-     "stelle": 502,
+     "stelle": 506,
      "creato": "2026-10-27"
     }
    ]
@@ -4582,8 +4662,8 @@
      "calcolato": "prova",
      "pubblicato": "prova",
      "domanda_it": null,
-     "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "calcolato_it": "prova",
+     "pubblicato_it": "prova"
     },
     "rag": {
      "slancio": -0.141,
@@ -4747,8 +4827,8 @@
      "calcolato": "prova",
      "pubblicato": "prova",
      "domanda_it": null,
-     "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "calcolato_it": "prova",
+     "pubblicato_it": "prova"
     },
     "rag": {
      "slancio": -0.006,
@@ -4912,8 +4992,8 @@
      "calcolato": "prova",
      "pubblicato": "prova",
      "domanda_it": null,
-     "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "calcolato_it": "prova",
+     "pubblicato_it": "prova"
     },
     "rag": {
      "slancio": 0.0881,
@@ -5077,8 +5157,8 @@
      "calcolato": "prova",
      "pubblicato": "prova",
      "domanda_it": null,
-     "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "calcolato_it": "prova",
+     "pubblicato_it": "prova"
     },
     "rag": {
      "slancio": 0.1479,
@@ -5242,8 +5322,8 @@
      "calcolato": "prova",
      "pubblicato": "prova",
      "domanda_it": null,
-     "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "calcolato_it": "prova",
+     "pubblicato_it": "prova"
     },
     "rag": {
      "slancio": 0.172,
@@ -5407,8 +5487,8 @@
      "calcolato": "prova",
      "pubblicato": "prova",
      "domanda_it": null,
-     "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "calcolato_it": "prova",
+     "pubblicato_it": "prova"
     },
     "rag": {
      "slancio": 0.1491,
@@ -5546,162 +5626,162 @@
    "mese": "2026-09",
    "competenze": {
     "agenti": {
-     "slancio": 0.4393,
+     "slancio": 0.4386,
      "incerto": false,
-     "domanda": 28.223,
+     "domanda": 28.558,
      "calcolato": "impara-ora",
      "pubblicato": "impara-ora",
-     "domanda_it": 39.755,
+     "domanda_it": 38.404,
      "calcolato_it": "impara-ora",
      "pubblicato_it": "impara-ora"
     },
     "coding-agenti": {
-     "slancio": 0.9545,
+     "slancio": 0.9536,
      "incerto": false,
-     "domanda": 2.11,
+     "domanda": 1.862,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.37,
+     "domanda_it": 0.336,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "mcp": {
      "slancio": 0.3062,
      "incerto": false,
-     "domanda": 2.571,
+     "domanda": 2.553,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 3.035,
-     "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "domanda_it": 2.833,
+     "calcolato_it": "prova",
+     "pubblicato_it": "prova"
     },
     "rag": {
-     "slancio": 0.0451,
+     "slancio": 0.0476,
      "incerto": false,
-     "domanda": 5.696,
+     "domanda": 5.672,
      "calcolato": "impara-ora",
      "pubblicato": "impara-ora",
-     "domanda_it": 6.515,
+     "domanda_it": 6.315,
      "calcolato_it": "impara-ora",
      "pubblicato_it": "impara-ora"
     },
     "valutazione": {
-     "slancio": 0.7335,
+     "slancio": 0.7401,
      "incerto": false,
-     "domanda": 0.613,
+     "domanda": 0.594,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.473,
+     "domanda_it": 0.425,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "post-training": {
-     "slancio": 0.1962,
+     "slancio": 0.2059,
      "incerto": false,
-     "domanda": 0.269,
+     "domanda": 0.275,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.296,
+     "domanda_it": 0.29,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "context-engineering": {
-     "slancio": -0.2494,
+     "slancio": -0.2484,
      "incerto": false,
-     "domanda": 13.658,
+     "domanda": 13.806,
      "calcolato": "consolida",
      "pubblicato": "consolida",
-     "domanda_it": 10.586,
+     "domanda_it": 10.378,
      "calcolato_it": "consolida",
      "pubblicato_it": "consolida"
     },
     "sicurezza": {
-     "slancio": 0.0011,
+     "slancio": 0.0054,
      "incerto": false,
-     "domanda": 0.218,
+     "domanda": 0.247,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 1.481,
+     "domanda_it": 1.451,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "governance": {
-     "slancio": -0.2237,
+     "slancio": -0.2252,
      "incerto": true,
-     "domanda": 2.117,
+     "domanda": 2.171,
      "calcolato": "osserva",
      "pubblicato": "osserva",
-     "domanda_it": 0.666,
+     "domanda_it": 0.653,
      "calcolato_it": "osserva",
      "pubblicato_it": "osserva"
     },
     "dati-per-ai": {
-     "slancio": 0.1534,
+     "slancio": 0.1606,
      "incerto": false,
-     "domanda": 1.868,
+     "domanda": 1.822,
      "calcolato": "prova",
      "pubblicato": "osserva",
-     "domanda_it": 1.407,
+     "domanda_it": 1.255,
      "calcolato_it": "prova",
      "pubblicato_it": "osserva"
     },
     "text-to-sql": {
-     "slancio": 1.3404,
+     "slancio": 1.3465,
      "incerto": true,
-     "domanda": 0.115,
+     "domanda": 0.101,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.142,
+     "domanda_it": 0.109,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "vector-db": {
-     "slancio": -0.4648,
+     "slancio": -0.465,
      "incerto": true,
-     "domanda": 2.098,
+     "domanda": 2.1,
      "calcolato": "osserva",
      "pubblicato": "osserva",
-     "domanda_it": 3.109,
+     "domanda_it": 3.084,
      "calcolato_it": "consolida",
      "pubblicato_it": "consolida"
     },
     "multimodale": {
-     "slancio": 0.1082,
+     "slancio": 0.1116,
      "incerto": false,
-     "domanda": 7.002,
+     "domanda": 7.109,
      "calcolato": "impara-ora",
      "pubblicato": "impara-ora",
-     "domanda_it": 2.602,
+     "domanda_it": 2.597,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "llmops": {
-     "slancio": 0.298,
+     "slancio": 0.3011,
      "incerto": true,
-     "domanda": 9.451,
+     "domanda": 9.394,
      "calcolato": "impara-ora",
      "pubblicato": "impara-ora",
-     "domanda_it": 11.253,
+     "domanda_it": 10.854,
      "calcolato_it": "impara-ora",
      "pubblicato_it": "impara-ora"
     },
     "modelli-locali": {
-     "slancio": 0.2139,
+     "slancio": 0.2203,
      "incerto": false,
-     "domanda": 0.085,
+     "domanda": 0.117,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.213,
+     "domanda_it": 0.186,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "robotica": {
-     "slancio": 1.235,
+     "slancio": 1.2431,
      "incerto": true,
-     "domanda": 0.105,
+     "domanda": 0.108,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.296,
+     "domanda_it": 0.29,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     }
@@ -5711,57 +5791,57 @@
    "mese": "2026-10",
    "competenze": {
     "agenti": {
-     "slancio": 0.5215,
+     "slancio": 0.521,
      "incerto": false,
-     "domanda": 34.77,
+     "domanda": 34.199,
      "calcolato": "impara-ora",
      "pubblicato": "impara-ora",
-     "domanda_it": 47.886,
+     "domanda_it": 49.113,
      "calcolato_it": "impara-ora",
      "pubblicato_it": "impara-ora"
     },
     "coding-agenti": {
-     "slancio": 0.9623,
+     "slancio": 0.9637,
      "incerto": false,
-     "domanda": 1.707,
+     "domanda": 1.951,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.291,
+     "domanda_it": 0.231,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "mcp": {
-     "slancio": 0.6844,
+     "slancio": 0.6932,
      "incerto": false,
-     "domanda": 3.619,
+     "domanda": 3.904,
      "calcolato": "impara-ora",
      "pubblicato": "prova",
-     "domanda_it": 4.059,
+     "domanda_it": 4.076,
      "calcolato_it": "impara-ora",
-     "pubblicato_it": "impara-ora"
+     "pubblicato_it": "prova"
     },
     "rag": {
-     "slancio": 0.0275,
+     "slancio": 0.032,
      "incerto": false,
-     "domanda": 7.787,
+     "domanda": 8.162,
      "calcolato": "impara-ora",
      "pubblicato": "impara-ora",
-     "domanda_it": 9.255,
+     "domanda_it": 9.495,
      "calcolato_it": "impara-ora",
      "pubblicato_it": "impara-ora"
     },
     "valutazione": {
-     "slancio": 0.9938,
+     "slancio": 1.0038,
      "incerto": false,
-     "domanda": 1.007,
+     "domanda": 1.131,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.82,
+     "domanda_it": 0.968,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "post-training": {
-     "slancio": 0.2989,
+     "slancio": 0.3057,
      "incerto": false,
      "domanda": 0.361,
      "calcolato": "prova",
@@ -5771,69 +5851,69 @@
      "pubblicato_it": "prova"
     },
     "context-engineering": {
-     "slancio": -0.2786,
+     "slancio": -0.2789,
      "incerto": false,
-     "domanda": 16.189,
+     "domanda": 16.369,
      "calcolato": "consolida",
      "pubblicato": "consolida",
-     "domanda_it": 15.208,
+     "domanda_it": 15.273,
      "calcolato_it": "consolida",
      "pubblicato_it": "consolida"
     },
     "sicurezza": {
-     "slancio": 0.0755,
+     "slancio": 0.0855,
      "incerto": false,
-     "domanda": 0.322,
+     "domanda": 0.373,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 1.619,
+     "domanda_it": 1.824,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "governance": {
-     "slancio": -0.2761,
+     "slancio": -0.2765,
      "incerto": true,
-     "domanda": 2.296,
+     "domanda": 2.23,
      "calcolato": "osserva",
      "pubblicato": "osserva",
-     "domanda_it": 0.63,
+     "domanda_it": 0.714,
      "calcolato_it": "osserva",
      "pubblicato_it": "osserva"
     },
     "dati-per-ai": {
-     "slancio": 0.1877,
+     "slancio": 0.1938,
      "incerto": false,
-     "domanda": 2.238,
+     "domanda": 2.387,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.58,
+     "domanda_it": 0.514,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "text-to-sql": {
-     "slancio": 1.5725,
+     "slancio": 1.559,
      "incerto": true,
-     "domanda": 0.155,
+     "domanda": 0.166,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.14,
+     "domanda_it": 0.187,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     },
     "vector-db": {
-     "slancio": -0.5556,
+     "slancio": -0.5559,
      "incerto": true,
-     "domanda": 2.623,
+     "domanda": 2.942,
      "calcolato": "osserva",
      "pubblicato": "osserva",
-     "domanda_it": 3.949,
+     "domanda_it": 4.517,
      "calcolato_it": "consolida",
      "pubblicato_it": "consolida"
     },
     "multimodale": {
-     "slancio": 0.1644,
+     "slancio": 0.1658,
      "incerto": false,
-     "domanda": 7.247,
+     "domanda": 7.21,
      "calcolato": "impara-ora",
      "pubblicato": "impara-ora",
      "domanda_it": 2.388,
@@ -5841,19 +5921,19 @@
      "pubblicato_it": "prova"
     },
     "llmops": {
-     "slancio": -0.0978,
+     "slancio": -0.1093,
      "incerto": false,
-     "domanda": 10.967,
+     "domanda": 10.791,
      "calcolato": "consolida",
      "pubblicato": "impara-ora",
-     "domanda_it": 14.294,
+     "domanda_it": 14.636,
      "calcolato_it": "consolida",
      "pubblicato_it": "impara-ora"
     },
     "modelli-locali": {
-     "slancio": 0.5046,
+     "slancio": 0.5063,
      "incerto": false,
-     "domanda": 0.11,
+     "domanda": 0.14,
      "calcolato": "prova",
      "pubblicato": "prova",
      "domanda_it": 0.272,
@@ -5861,12 +5941,12 @@
      "pubblicato_it": "prova"
     },
     "robotica": {
-     "slancio": 1.0141,
+     "slancio": 1.0248,
      "incerto": true,
-     "domanda": 0.16,
+     "domanda": 0.195,
      "calcolato": "prova",
      "pubblicato": "prova",
-     "domanda_it": 0.138,
+     "domanda_it": 0.185,
      "calcolato_it": "prova",
      "pubblicato_it": "prova"
     }

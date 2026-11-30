@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "siti": {
   "Colossus 2": {
-   "lat": 34.98929,
-   "lon": -90.03857,
+   "lat": 34.98933,
+   "lon": -90.03854,
    "posizione": "epoch"
   },
   "OpenAI Stargate Abilene": {
@@ -14,6 +14,11 @@
   "Anthropic-Amazon New Carlisle": {
    "lat": 41.67936,
    "lon": -86.47123,
+   "posizione": "epoch"
+  },
+  "Meta Prometheus": {
+   "lat": 40.08778,
+   "lon": -82.74276,
    "posizione": "epoch"
   },
   "Microsoft Fairwater Atlanta": {
@@ -29,11 +34,6 @@
   "DayOne Nusajaya": {
    "lat": 1.42938,
    "lon": 103.59785,
-   "posizione": "epoch"
-  },
-  "Meta Prometheus": {
-   "lat": 40.08778,
-   "lon": -82.74276,
    "posizione": "epoch"
   },
   "DayOne Kempas": {
@@ -356,6 +356,11 @@
    "lon": -98.78969,
    "posizione": "epoch"
   },
+  "Mistral BruyÃ¨res-le-ChÃ¢tel": {
+   "lat": 48.59798,
+   "lon": 2.19721,
+   "posizione": "epoch"
+  },
   "CoreWeave Dalton 1 & 2": {
    "lat": 34.71318,
    "lon": -84.95105,
@@ -381,9 +386,19 @@
    "lon": -22.57644,
    "posizione": "epoch"
   },
+  "Anthropic Abernathy": {
+   "lat": 33.8733,
+   "lon": -101.84747,
+   "posizione": "epoch"
+  },
   "Anthropic Barber Lake": {
    "lat": 32.39807,
    "lon": -100.91981,
+   "posizione": "epoch"
+  },
+  "Anthropic River Bend": {
+   "lat": 30.71802,
+   "lon": -91.31702,
    "posizione": "epoch"
   },
   "CoreWeave Lancaster Greenfield site": {

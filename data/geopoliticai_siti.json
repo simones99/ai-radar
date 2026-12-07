@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "siti": {
   "Colossus 2": {
    "lat": 34.98933,
@@ -46,6 +46,11 @@
    "lon": -87.9152,
    "posizione": "epoch"
   },
+  "Google Fort Wayne": {
+   "lat": 41.03177,
+   "lon": -85.04886,
+   "posizione": "epoch"
+  },
   "Google Columbus": {
    "lat": 39.84913,
    "lon": -82.99661,
@@ -66,6 +71,11 @@
    "lon": -111.67587,
    "posizione": "epoch"
   },
+  "Google Red Oak": {
+   "lat": 32.53767,
+   "lon": -96.79351,
+   "posizione": "epoch"
+  },
   "Colossus 1": {
    "lat": 35.06017,
    "lon": -90.15546,
@@ -79,6 +89,11 @@
   "CoreWeave Denton TX": {
    "lat": 33.21479,
    "lon": -97.21003,
+   "posizione": "epoch"
+  },
+  "OpenAI Stargate UAE": {
+   "lat": 24.15029,
+   "lon": 54.44278,
    "posizione": "epoch"
   },
   "QTS Richmond 1": {
@@ -236,19 +251,14 @@
    "lon": -0.04904,
    "posizione": "epoch"
   },
-  "VNET Bayin Ulanqab": {
-   "lat": 40.98109,
-   "lon": 113.31431,
-   "posizione": "epoch"
-  },
   "Google Arcola": {
    "lat": 38.94189,
    "lon": -77.53159,
    "posizione": "epoch"
   },
-  "Google Red Oak": {
-   "lat": 32.53767,
-   "lon": -96.79351,
+  "VNET Bayin Ulanqab": {
+   "lat": 40.98109,
+   "lon": 113.31431,
    "posizione": "epoch"
   },
   "Google Papillion": {
@@ -299,6 +309,11 @@
   "Core42 Lake Mariner": {
    "lat": 43.35493,
    "lon": -78.60604,
+   "posizione": "epoch"
+  },
+  "China Unicom Hohhot": {
+   "lat": 40.86941,
+   "lon": 111.74473,
    "posizione": "epoch"
   },
   "Microsoft SAT40": {
@@ -354,6 +369,11 @@
   "Vantage TX1": {
    "lat": 29.41781,
    "lon": -98.78969,
+   "posizione": "epoch"
+  },
+  "China Mobile Horinger": {
+   "lat": 40.53488,
+   "lon": 111.81397,
    "posizione": "epoch"
   },
   "Mistral BruyÃ¨res-le-ChÃ¢tel": {
@@ -431,11 +451,6 @@
    "lon": -91.72237,
    "posizione": "epoch"
   },
-  "Google Fort Wayne": {
-   "lat": 41.03177,
-   "lon": -85.04886,
-   "posizione": "epoch"
-  },
   "Meta Bowling Green": {
    "lat": 41.46732,
    "lon": -83.63613,
@@ -474,11 +489,6 @@
   "OpenAI Stargate Shackelford": {
    "lat": 32.54376,
    "lon": -99.54831,
-   "posizione": "epoch"
-  },
-  "OpenAI Stargate UAE": {
-   "lat": 24.15029,
-   "lon": 54.44278,
    "posizione": "epoch"
   },
   "OpenAI Stargate Wisconsin": {

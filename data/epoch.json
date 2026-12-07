@@ -3862,6 +3862,15 @@
    "open": false
   },
   {
+   "m": "DeepSeek V4.1 Flash 1017",
+   "o": "DeepSeek",
+   "d": "2026-10-17",
+   "c": 4.32e+24,
+   "f": false,
+   "a": "Cina",
+   "open": true
+  },
+  {
    "m": "Ripple-65B Preview",
    "o": "Ricursive Intelligence",
    "d": "2026-11-04",
@@ -4139,7 +4148,7 @@
   {
    "anno": 2026,
    "area": "Cina",
-   "n": 34
+   "n": 35
   },
   {
    "anno": 2026,
@@ -4210,8 +4219,8 @@
   },
   {
    "anno": 2026,
-   "aperti": 36,
-   "totale": 103
+   "aperti": 37,
+   "totale": 104
   }
  ],
  "recenti": [
@@ -4248,6 +4257,13 @@
    "o": "Ricursive Intelligence",
    "d": "2026-11-04",
    "a": "n.d.",
+   "accesso": "Open weights (unrestricted)"
+  },
+  {
+   "m": "DeepSeek V4.1 Flash 1017",
+   "o": "DeepSeek",
+   "d": "2026-10-17",
+   "a": "Cina",
    "accesso": "Open weights (unrestricted)"
   },
   {
@@ -4291,18 +4307,11 @@
    "d": "2026-10-06",
    "a": "UE",
    "accesso": "Open weights (restricted use)"
-  },
-  {
-   "m": "GPT-6.1 Sol",
-   "o": "OpenAI",
-   "d": "2026-09-29",
-   "a": "USA",
-   "accesso": "API access"
   }
  ],
  "anno_in_corso": 2026,
  "fonte": "Epoch AI, Data on AI Models (CC BY 4.0)",
  "url": "https://epoch.ai/data/ai-models",
  "file": "https://epoch.ai/data/notable_ai_models.csv",
- "modelli": 1102
+ "modelli": 1103
 }

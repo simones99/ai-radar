@@ -1,89 +1,89 @@
 {
- "aggiornato": "2026-11-30T17:14:03+00:00",
+ "aggiornato": "2026-12-07T17:24:06+00:00",
  "fonti": {
   "epoch": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:00:44+00:00",
+   "ultimo_successo": "2026-12-07T17:08:20+00:00",
    "dettagli": {
-    "modelli": 1102
+    "modelli": 1103
    },
-   "secondi": 0.4
+   "secondi": 0.5
   },
   "arxiv": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:03:50+00:00",
+   "ultimo_successo": "2026-12-07T17:14:13+00:00",
    "dettagli": {
     "chiamate": 34,
     "serie": 17
    },
-   "secondi": 185.2
+   "secondi": 352.5
   },
   "github": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:06:22+00:00",
+   "ultimo_successo": "2026-12-07T17:16:55+00:00",
    "dettagli": {
     "chiamate": 68,
     "topic": 16,
     "base": 4,
     "repository": 12
    },
-   "secondi": 152.5
+   "secondi": 162.3
   },
   "huggingface": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:06:22+00:00",
+   "ultimo_successo": "2026-12-07T17:16:55+00:00",
    "dettagli": {
     "modelli": 100
    },
-   "secondi": 0.0
+   "secondi": 0.1
   },
   "adzuna": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:12:39+00:00",
+   "ultimo_successo": "2026-12-07T17:23:11+00:00",
    "dettagli": {
     "chiamate": 136
    },
-   "secondi": 376.1
+   "secondi": 375.3
   },
   "eurostat": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:12:39+00:00",
+   "ultimo_successo": "2026-12-07T17:23:11+00:00",
    "dettagli": {
     "paesi": 10
    },
-   "secondi": 0.7
+   "secondi": 0.4
   },
   "feeds": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:13:24+00:00",
+   "ultimo_successo": "2026-12-07T17:23:25+00:00",
    "dettagli": {
-    "notizie": 104,
+    "notizie": 100,
     "feed_non_letti": 0
    },
-   "secondi": 38.3
+   "secondi": 5.0
   },
   "radar": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:14:03+00:00",
+   "ultimo_successo": "2026-12-07T17:24:06+00:00",
    "dettagli": {
     "competenze": 16,
     "posizionate": 16,
-    "incerte": 4
+    "incerte": 3
    },
    "secondi": 0.0
   },
   "owid": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:12:46+00:00",
+   "ultimo_successo": "2026-12-07T17:23:20+00:00",
    "dettagli": {
     "serie": 13,
     "errori": 0
    },
-   "secondi": 6.3
+   "secondi": 8.3
   },
   "ai_act": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:12:46+00:00",
+   "ultimo_successo": "2026-12-07T17:23:20+00:00",
    "dettagli": {
     "scadenze": 8
    },
@@ -91,7 +91,7 @@
   },
   "rapporti": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:12:46+00:00",
+   "ultimo_successo": "2026-12-07T17:23:20+00:00",
    "dettagli": {
     "rapporti": 4
    },
@@ -99,39 +99,39 @@
   },
   "risorse": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:14:03+00:00",
+   "ultimo_successo": "2026-12-07T17:24:06+00:00",
    "dettagli": {
     "link": 54,
     "richieste": 54,
     "non_raggiungibili": 0
    },
-   "secondi": 38.9
+   "secondi": 41.1
   },
   "eurostat_settori": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:12:40+00:00",
+   "ultimo_successo": "2026-12-07T17:23:12+00:00",
    "dettagli": {
     "settori": 11,
     "anno": "2025"
    },
-   "secondi": 0.2
+   "secondi": 0.3
   },
   "geopoliticai": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:00:45+00:00",
+   "ultimo_successo": "2026-12-07T17:08:21+00:00",
    "dettagli": {
     "zone": 10,
-    "modelli_large": 538,
-    "modelli_eci": 263,
-    "data_center": 99,
-    "siti_con_posizione": 99,
+    "modelli_large": 539,
+    "modelli_eci": 264,
+    "data_center": 101,
+    "siti_con_posizione": 101,
     "richieste_nominatim": 0
    },
-   "secondi": 0.6
+   "secondi": 0.7
   },
   "catena": {
    "stato": "ok",
-   "ultimo_successo": "2026-11-30T17:12:46+00:00",
+   "ultimo_successo": "2026-12-07T17:23:20+00:00",
    "dettagli": {
     "anelli": 4,
     "fili": 3

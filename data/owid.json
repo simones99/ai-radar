@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T17:12:46+00:00",
+ "aggiornato": "2026-12-07T17:23:20+00:00",
  "errori": {},
  "serie": {
   "investimenti_privati": {
@@ -3194,9 +3194,9 @@
   },
   "nvidia_ricavi": {
    "titolo": "NVIDIA’s quarterly revenue by market segment",
-   "unita": "US dollars",
+   "unita": "current US$",
    "citazione": "NVIDIA Corporation (2026) – with major processing by Our World in Data",
-   "aggiornato_owid": "2026-09-02",
+   "aggiornato_owid": "2026-12-01",
    "url": "https://ourworldindata.org/grapher/nvidia-quarterly-revenue-segment",
    "licenza": "© NVIDIA",
    "punti": [
@@ -3451,6 +3451,11 @@
      "v": 89023000000.0
     },
     {
+     "entita": "Data centers and AI",
+     "t": "2026-Q4",
+     "v": 107610000000.0
+    },
+    {
      "entita": "Total",
      "t": "2014-Q2",
      "v": 1103000000.0
@@ -3699,6 +3704,11 @@
      "entita": "Total",
      "t": "2026-Q3",
      "v": 96221000000.0
+    },
+    {
+     "entita": "Total",
+     "t": "2026-Q4",
+     "v": 115844000000.0
     }
    ]
   },

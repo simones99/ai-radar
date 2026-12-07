@@ -2,7 +2,6 @@
  "fonte": "GitHub REST API",
  "url": "https://github.com",
  "mesi": [
-  "2025-10",
   "2025-11",
   "2025-12",
   "2026-01",
@@ -14,7 +13,8 @@
   "2026-07",
   "2026-08",
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
  "topic_names": {
   "agenti": "ai-agents",
@@ -36,7 +36,6 @@
  },
  "topics": {
   "agenti": {
-   "2025-10": 932,
    "2025-11": 1131,
    "2025-12": 1580,
    "2026-01": 2450,
@@ -48,10 +47,10 @@
    "2026-07": 16272,
    "2026-08": 17973,
    "2026-09": 17995,
-   "2026-10": 25601
+   "2026-10": 25979,
+   "2026-11": 213173
   },
   "coding-agenti": {
-   "2025-10": 27,
    "2025-11": 26,
    "2025-12": 29,
    "2026-01": 86,
@@ -63,10 +62,10 @@
    "2026-07": 984,
    "2026-08": 1372,
    "2026-09": 1237,
-   "2026-10": 1442
+   "2026-10": 1463,
+   "2026-11": 1263
   },
   "mcp": {
-   "2025-10": 1028,
    "2025-11": 1086,
    "2025-12": 1419,
    "2026-01": 2129,
@@ -78,10 +77,10 @@
    "2026-07": 11008,
    "2026-08": 11737,
    "2026-09": 14191,
-   "2026-10": 22580
+   "2026-10": 22825,
+   "2026-11": 24675
   },
   "rag": {
-   "2025-10": 954,
    "2025-11": 1167,
    "2025-12": 1331,
    "2026-01": 1614,
@@ -93,10 +92,10 @@
    "2026-07": 6280,
    "2026-08": 5909,
    "2026-09": 6240,
-   "2026-10": 7326
+   "2026-10": 7425,
+   "2026-11": 6929
   },
   "valutazione": {
-   "2025-10": 51,
    "2025-11": 45,
    "2025-12": 65,
    "2026-01": 110,
@@ -108,10 +107,10 @@
    "2026-07": 1064,
    "2026-08": 1414,
    "2026-09": 1660,
-   "2026-10": 2304
+   "2026-10": 2362,
+   "2026-11": 2556
   },
   "post-training": {
-   "2025-10": 104,
    "2025-11": 128,
    "2025-12": 115,
    "2026-01": 162,
@@ -123,10 +122,10 @@
    "2026-07": 382,
    "2026-08": 393,
    "2026-09": 423,
-   "2026-10": 529
+   "2026-10": 539,
+   "2026-11": 611
   },
   "context-engineering": {
-   "2025-10": 230,
    "2025-11": 271,
    "2025-12": 368,
    "2026-01": 486,
@@ -138,10 +137,10 @@
    "2026-07": 2476,
    "2026-08": 2342,
    "2026-09": 2122,
-   "2026-10": 2449
+   "2026-10": 2471,
+   "2026-11": 2566
   },
   "sicurezza": {
-   "2025-10": 48,
    "2025-11": 54,
    "2025-12": 118,
    "2026-01": 136,
@@ -153,10 +152,10 @@
    "2026-07": 773,
    "2026-08": 800,
    "2026-09": 934,
-   "2026-10": 1134
+   "2026-10": 1158,
+   "2026-11": 1337
   },
   "governance": {
-   "2025-10": 39,
    "2025-11": 61,
    "2025-12": 110,
    "2026-01": 153,
@@ -168,10 +167,10 @@
    "2026-07": 784,
    "2026-08": 915,
    "2026-09": 829,
-   "2026-10": 773
+   "2026-10": 792,
+   "2026-11": 698
   },
   "dati-per-ai": {
-   "2025-10": 364,
    "2025-11": 416,
    "2025-12": 515,
    "2026-01": 651,
@@ -183,10 +182,10 @@
    "2026-07": 1937,
    "2026-08": 2064,
    "2026-09": 2143,
-   "2026-10": 2537
+   "2026-10": 2586,
+   "2026-11": 2534
   },
   "text-to-sql": {
-   "2025-10": 20,
    "2025-11": 19,
    "2025-12": 26,
    "2026-01": 39,
@@ -198,10 +197,10 @@
    "2026-07": 198,
    "2026-08": 185,
    "2026-09": 276,
-   "2026-10": 432
+   "2026-10": 441,
+   "2026-11": 462
   },
   "vector-db": {
-   "2025-10": 216,
    "2025-11": 225,
    "2025-12": 278,
    "2026-01": 372,
@@ -213,10 +212,10 @@
    "2026-07": 707,
    "2026-08": 571,
    "2026-09": 498,
-   "2026-10": 409
+   "2026-10": 411,
+   "2026-11": 360
   },
   "multimodale": {
-   "2025-10": 84,
    "2025-11": 76,
    "2025-12": 79,
    "2026-01": 115,
@@ -228,10 +227,10 @@
    "2026-07": 317,
    "2026-08": 542,
    "2026-09": 426,
-   "2026-10": 573
+   "2026-10": 582,
+   "2026-11": 666
   },
   "llmops": {
-   "2025-10": 37,
    "2025-11": 25,
    "2025-12": 48,
    "2026-01": 77,
@@ -243,10 +242,10 @@
    "2026-07": 474,
    "2026-08": 431,
    "2026-09": 404,
-   "2026-10": 375
+   "2026-10": 379,
+   "2026-11": 373
   },
   "modelli-locali": {
-   "2025-10": 57,
    "2025-11": 102,
    "2025-12": 148,
    "2026-01": 205,
@@ -258,10 +257,10 @@
    "2026-07": 1052,
    "2026-08": 1173,
    "2026-09": 1423,
-   "2026-10": 2094
+   "2026-10": 2130,
+   "2026-11": 2106
   },
   "robotica": {
-   "2025-10": 13,
    "2025-11": 20,
    "2025-12": 25,
    "2026-01": 29,
@@ -273,7 +272,8 @@
    "2026-07": 158,
    "2026-08": 98,
    "2026-09": 196,
-   "2026-10": 243
+   "2026-10": 244,
+   "2026-11": 267
   }
  },
  "base_topics": [
@@ -284,7 +284,6 @@
  ],
  "base_per_topic": {
   "llm": {
-   "2025-10": 2081,
    "2025-11": 2425,
    "2025-12": 3101,
    "2026-01": 3982,
@@ -296,10 +295,10 @@
    "2026-07": 17305,
    "2026-08": 15728,
    "2026-09": 17059,
-   "2026-10": 22356
+   "2026-10": 22659,
+   "2026-11": 22571
   },
   "ai": {
-   "2025-10": 3816,
    "2025-11": 4022,
    "2025-12": 4618,
    "2026-01": 5894,
@@ -311,10 +310,10 @@
    "2026-07": 13466,
    "2026-08": 11060,
    "2026-09": 9679,
-   "2026-10": 9646
+   "2026-10": 9764,
+   "2026-11": 9067
   },
   "artificial-intelligence": {
-   "2025-10": 615,
    "2025-11": 683,
    "2025-12": 751,
    "2026-01": 864,
@@ -326,10 +325,10 @@
    "2026-07": 4497,
    "2026-08": 3140,
    "2026-09": 2162,
-   "2026-10": 2227
+   "2026-10": 2287,
+   "2026-11": 3038
   },
   "generative-ai": {
-   "2025-10": 442,
    "2025-11": 435,
    "2025-12": 610,
    "2026-01": 673,
@@ -341,11 +340,11 @@
    "2026-07": 1973,
    "2026-08": 1967,
    "2026-09": 1814,
-   "2026-10": 1932
+   "2026-10": 1959,
+   "2026-11": 2060
   }
  },
  "base": {
-  "2025-10": 6954,
   "2025-11": 7565,
   "2025-12": 9080,
   "2026-01": 11413,
@@ -357,7 +356,8 @@
   "2026-07": 37241,
   "2026-08": 31895,
   "2026-09": 30714,
-  "2026-10": 36161
+  "2026-10": 36669,
+  "2026-11": 36736
  },
  "in_crescita": {
   "agenti": [
@@ -365,21 +365,21 @@
     "nome": "Ebony-Vinyl/dsh-our-free-model",
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "descrizione": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there…",
-    "stelle": 91337,
+    "stelle": 95616,
     "creato": "2026-09-24"
    },
    {
     "nome": "yetone/magpie",
     "url": "https://github.com/yetone/magpie",
     "descrizione": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "stelle": 43649,
+    "stelle": 46547,
     "creato": "2026-09-23"
    },
    {
     "nome": "BaaRai/ARTEX",
     "url": "https://github.com/BaaRai/ARTEX",
-    "descrizione": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "stelle": 26626,
+    "descrizione": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "stelle": 33983,
     "creato": "2026-10-08"
    }
   ],
@@ -388,45 +388,45 @@
     "nome": "ccch1mneyyy/dsh-Go",
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
     "descrizione": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-    "stelle": 35102,
+    "stelle": 40123,
     "creato": "2026-10-25"
-   },
-   {
-    "nome": "kajisho5/ffmpeg-skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "descrizione": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clo…",
-    "stelle": 12947,
-    "creato": "2026-09-03"
    },
    {
     "nome": "microsoft/TokenEconomizer",
     "url": "https://github.com/microsoft/TokenEconomizer",
     "descrizione": "Experience-Driven Black-Box Cost Control for Coding Agents",
-    "stelle": 8271,
+    "stelle": 8451,
     "creato": "2026-10-13"
+   },
+   {
+    "nome": "microsoft/FreeHand",
+    "url": "https://github.com/microsoft/FreeHand",
+    "descrizione": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mo…",
+    "stelle": 5170,
+    "creato": "2026-11-17"
    }
   ],
   "mcp": [
    {
     "nome": "BaaRai/ARTEX",
     "url": "https://github.com/BaaRai/ARTEX",
-    "descrizione": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "stelle": 26626,
+    "descrizione": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "stelle": 33983,
     "creato": "2026-10-08"
    },
    {
     "nome": "tangency-labs/solidcraft",
     "url": "https://github.com/tangency-labs/solidcraft",
     "descrizione": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-    "stelle": 19274,
+    "stelle": 20319,
     "creato": "2026-10-07"
    },
    {
-    "nome": "kajisho5/ffmpeg-skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "descrizione": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clo…",
-    "stelle": 12947,
-    "creato": "2026-09-03"
+    "nome": "erkamyaman/rust-anything",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "descrizione": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "stelle": 14885,
+    "creato": "2026-11-16"
    }
   ],
   "rag": [
@@ -434,45 +434,45 @@
     "nome": "youngyangyang04/llm-master",
     "url": "https://github.com/youngyangyang04/llm-master",
     "descrizione": "大模型（LLM）全栈学习路线与中文教程🔥：覆盖 Prompt Engineering、RAG、AI Agent、MCP、微调、模型部署、Transformer、AI 编程与大厂面试，从入门到生产实践。",
-    "stelle": 1771,
+    "stelle": 1842,
     "creato": "2026-09-12"
    },
    {
     "nome": "Zleap-AI/SAG-Wiki",
     "url": "https://github.com/Zleap-AI/SAG-Wiki",
     "descrizione": "A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.",
-    "stelle": 1745,
+    "stelle": 1801,
     "creato": "2026-10-18"
    },
    {
-    "nome": "himovo/movo",
-    "url": "https://github.com/himovo/movo",
-    "descrizione": "Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.",
-    "stelle": 803,
-    "creato": "2026-09-01"
+    "nome": "weavon/weavon",
+    "url": "https://github.com/weavon/weavon",
+    "descrizione": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
+    "stelle": 853,
+    "creato": "2026-11-09"
    }
   ],
   "valutazione": [
    {
     "nome": "Minglink/dsh-jailbreak-workflow",
     "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
-    "descrizione": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness (dsh-workflow-lite 0.11.0): canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-    "stelle": 1317,
+    "descrizione": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+    "stelle": 2302,
     "creato": "2026-11-01"
-   },
-   {
-    "nome": "xinxuxin/keystone-bench",
-    "url": "https://github.com/xinxuxin/keystone-bench",
-    "descrizione": "A clinical decision-evidence benchmark: pull the one fact an answer rests on, and see whether the assistant's action moves with the evidence. Built on HealthBench.",
-    "stelle": 1130,
-    "creato": "2026-09-07"
    },
    {
     "nome": "NB-Corp/gpt-with-taste",
     "url": "https://github.com/NB-Corp/gpt-with-taste",
-    "descrizione": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.",
-    "stelle": 958,
+    "descrizione": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
+    "stelle": 1125,
     "creato": "2026-10-12"
+   },
+   {
+    "nome": "jwuthri-cloud/Tracely-ai",
+    "url": "https://github.com/jwuthri-cloud/Tracely-ai",
+    "descrizione": "Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable.",
+    "stelle": 843,
+    "creato": "2026-10-11"
    }
   ],
   "post-training": [
@@ -480,22 +480,22 @@
     "nome": "sous-labs/songe",
     "url": "https://github.com/sous-labs/songe",
     "descrizione": "A training engine for your local model, using your idle compute",
-    "stelle": 1170,
+    "stelle": 1286,
     "creato": "2026-11-20"
    },
    {
     "nome": "Valen-Team/Valen",
     "url": "https://github.com/Valen-Team/Valen",
     "descrizione": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX…",
-    "stelle": 940,
+    "stelle": 962,
     "creato": "2026-09-23"
    },
    {
-    "nome": "modelscope/ms-cookbook",
-    "url": "https://github.com/modelscope/ms-cookbook",
-    "descrizione": "魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型到构建实际应用。",
-    "stelle": 550,
-    "creato": "2026-09-11"
+    "nome": "Juneo-Lab/decision-forge",
+    "url": "https://github.com/Juneo-Lab/decision-forge",
+    "descrizione": "Compile organizational policy into verifiable decision training data.",
+    "stelle": 589,
+    "creato": "2026-10-30"
    }
   ],
   "context-engineering": [
@@ -503,21 +503,21 @@
     "nome": "google/elephant-goldfish-model",
     "url": "https://github.com/google/elephant-goldfish-model",
     "descrizione": "Open-source plugin for designing and reviewing software with agents",
-    "stelle": 24170,
+    "stelle": 25753,
     "creato": "2026-09-13"
    },
    {
     "nome": "JuneYaooo/rea-video",
     "url": "https://github.com/JuneYaooo/rea-video",
     "descrizione": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-    "stelle": 14991,
+    "stelle": 16966,
     "creato": "2026-10-29"
    },
    {
     "nome": "JoasASantos/REA-Prompts",
     "url": "https://github.com/JoasASantos/REA-Prompts",
     "descrizione": "REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program",
-    "stelle": 4512,
+    "stelle": 4617,
     "creato": "2026-10-19"
    }
   ],
@@ -526,22 +526,22 @@
     "nome": "qybaihe/bla",
     "url": "https://github.com/qybaihe/bla",
     "descrizione": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI re…",
-    "stelle": 7341,
+    "stelle": 8449,
     "creato": "2026-10-25"
    },
    {
     "nome": "N1nEmAn/sapper-v2",
     "url": "https://github.com/N1nEmAn/sapper-v2",
     "descrizione": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Found…",
-    "stelle": 2739,
+    "stelle": 2948,
     "creato": "2026-10-30"
    },
    {
-    "nome": "z91772524-ai/pojia-next",
-    "url": "https://github.com/z91772524-ai/pojia-next",
-    "descrizione": "四个 AI 客户端的内置提示词一键替换：DSH / WorkBuddy / ZCode / Codex。双击即用、可自证、改前备份、一键还原。免装 Python 单文件 exe；激活码在官方群内按公告领取。",
-    "stelle": 1282,
-    "creato": "2026-09-17"
+    "nome": "ThreatDefence/agentic-attack-detections",
+    "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+    "descrizione": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft…",
+    "stelle": 1418,
+    "creato": "2026-11-20"
    }
   ],
   "governance": [
@@ -549,21 +549,21 @@
     "nome": "wuyoscar/AISafetyHot",
     "url": "https://github.com/wuyoscar/AISafetyHot",
     "descrizione": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
-    "stelle": 2035,
+    "stelle": 2048,
     "creato": "2026-10-01"
    },
    {
     "nome": "agents-universe/agents-universe",
     "url": "https://github.com/agents-universe/agents-universe",
     "descrizione": "不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文中",
-    "stelle": 1047,
+    "stelle": 1119,
     "creato": "2026-09-10"
    },
    {
     "nome": "Continuum-AI-Corp/Orca-AI-Incident-Archive",
     "url": "https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive",
     "descrizione": "An open database of real-world AI agent incidents.",
-    "stelle": 569,
+    "stelle": 941,
     "creato": "2026-09-18"
    }
   ],
@@ -571,22 +571,22 @@
    {
     "nome": "hugues31/duckpad",
     "url": "https://github.com/hugues31/duckpad",
-    "descrizione": "The data transformation tool the open-source community deserves.",
-    "stelle": 298,
+    "descrizione": "The data transformation tool the open-source community deserves.  Build visual DuckDB pipelines in SQL or Python and trace a result cell back to the rows behind it.",
+    "stelle": 313,
     "creato": "2026-10-25"
    },
    {
     "nome": "jddevtime/open-lakehouse-compute-fabric",
     "url": "https://github.com/jddevtime/open-lakehouse-compute-fabric",
     "descrizione": "Open Lakehouse Compute Fabric: an open-source lakehouse platform with Microsoft Fabric Compute Extension.",
-    "stelle": 269,
+    "stelle": 270,
     "creato": "2026-10-12"
    },
    {
     "nome": "BlueRingsLabs/no-shortcuts",
     "url": "https://github.com/BlueRingsLabs/no-shortcuts",
     "descrizione": "Free Course : Data, Machine Learning, Deep Learning and AI Engineering, the long way round: the math, the code, the systems and the security. 173 lessons, 166 runnable labs, no shortcuts. Free under …",
-    "stelle": 178,
+    "stelle": 180,
     "creato": "2026-09-26"
    }
   ],
@@ -595,21 +595,21 @@
     "nome": "gogoymh/auto-ontology-mcp",
     "url": "https://github.com/gogoymh/auto-ontology-mcp",
     "descrizione": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.",
-    "stelle": 564,
+    "stelle": 580,
     "creato": "2026-11-06"
    },
    {
     "nome": "chaw1/datakeel",
     "url": "https://github.com/chaw1/datakeel",
     "descrizione": "Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.",
-    "stelle": 427,
+    "stelle": 565,
     "creato": "2026-10-23"
    },
    {
     "nome": "Future-Proof-DS/interactive-ai-ml-tools",
     "url": "https://github.com/Future-Proof-DS/interactive-ai-ml-tools",
     "descrizione": "Free interactive tools for data scientists to learn MLOps, ML system design and agentic analytics: a production ML system map, ML project structure, data drift simulator, agentic analytics system map…",
-    "stelle": 304,
+    "stelle": 305,
     "creato": "2026-11-02"
    }
   ],
@@ -618,15 +618,8 @@
     "nome": "kividbio/kividb",
     "url": "https://github.com/kividbio/kividb",
     "descrizione": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
-    "stelle": 1714,
+    "stelle": 2061,
     "creato": "2026-10-16"
-   },
-   {
-    "nome": "mancingr21-creator/telegram-channel-forwarder-ai",
-    "url": "https://github.com/mancingr21-creator/telegram-channel-forwarder-ai",
-    "descrizione": "Community-built Telegram channel forwarder with AI rewriting, made for Windows",
-    "stelle": 211,
-    "creato": "2026-11-27"
    },
    {
     "nome": "chenkanglin198904/Personal_External_Brain",
@@ -634,6 +627,13 @@
     "descrizione": "Not another ChatGPT wrapper. This is a local-first tool that turns your notes, web pages, PDFs and audio/video into a personal knowledge graph — running entirely on your own machine.",
     "stelle": 201,
     "creato": "2026-09-23"
+   },
+   {
+    "nome": "mancingr21-creator/telegram-channel-forwarder-ai",
+    "url": "https://github.com/mancingr21-creator/telegram-channel-forwarder-ai",
+    "descrizione": "Community-built Telegram channel forwarder with AI rewriting, made for Windows",
+    "stelle": 163,
+    "creato": "2026-11-27"
    }
   ],
   "multimodale": [
@@ -641,22 +641,22 @@
     "nome": "ARahim3/DigUp",
     "url": "https://github.com/ARahim3/DigUp",
     "descrizione": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
-    "stelle": 6588,
+    "stelle": 6650,
     "creato": "2026-10-08"
+   },
+   {
+    "nome": "Tencent/WePocketModel",
+    "url": "https://github.com/Tencent/WePocketModel",
+    "descrizione": "A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.",
+    "stelle": 1030,
+    "creato": "2026-11-16"
    },
    {
     "nome": "Valen-Team/Valen",
     "url": "https://github.com/Valen-Team/Valen",
     "descrizione": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX…",
-    "stelle": 940,
+    "stelle": 962,
     "creato": "2026-09-23"
-   },
-   {
-    "nome": "chipfighter/context-attachment-manager",
-    "url": "https://github.com/chipfighter/context-attachment-manager",
-    "descrizione": "Keep long, image-heavy Codex and Claude Code chats fast: earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.",
-    "stelle": 837,
-    "creato": "2026-09-24"
    }
   ],
   "llmops": [
@@ -664,44 +664,44 @@
     "nome": "respanai/respan-gateway",
     "url": "https://github.com/respanai/respan-gateway",
     "descrizione": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
-    "stelle": 1153,
+    "stelle": 1294,
     "creato": "2026-09-25"
    },
    {
     "nome": "jwuthri-cloud/Tracely-ai",
     "url": "https://github.com/jwuthri-cloud/Tracely-ai",
     "descrizione": "Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable.",
-    "stelle": 844,
+    "stelle": 843,
     "creato": "2026-10-11"
    },
    {
-    "nome": "heaven999b/hello-agent-system",
-    "url": "https://github.com/heaven999b/hello-agent-system",
-    "descrizione": "👋 Hello Agent System — learn enterprise AI agent system design by building every production layer from scratch. 17 bilingual lessons (EN/中文) with tested exercises: tools, architectures, reliability, …",
-    "stelle": 318,
-    "creato": "2026-09-27"
+    "nome": "jackulau/coding.sh",
+    "url": "https://github.com/jackulau/coding.sh",
+    "descrizione": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+    "stelle": 482,
+    "creato": "2026-11-07"
    }
   ],
   "modelli-locali": [
    {
-    "nome": "AienTech/dossier",
-    "url": "https://github.com/AienTech/dossier",
-    "descrizione": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
-    "stelle": 5569,
-    "creato": "2026-10-03"
-   },
-   {
     "nome": "simplexai-labs/linger",
     "url": "https://github.com/simplexai-labs/linger",
     "descrizione": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-desig…",
-    "stelle": 5548,
+    "stelle": 6337,
     "creato": "2026-11-10"
+   },
+   {
+    "nome": "AienTech/dossier",
+    "url": "https://github.com/AienTech/dossier",
+    "descrizione": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+    "stelle": 5636,
+    "creato": "2026-10-03"
    },
    {
     "nome": "mw00/project-maya",
     "url": "https://github.com/mw00/project-maya",
-    "descrizione": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, N…",
-    "stelle": 3564,
+    "descrizione": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini …",
+    "stelle": 3783,
     "creato": "2026-10-06"
    }
   ],
@@ -710,22 +710,22 @@
     "nome": "cobanov/awesome-fly",
     "url": "https://github.com/cobanov/awesome-fly",
     "descrizione": "A curated list of fruit fly connectome projects: MaleCNS, FlyWire, brain simulations, embodied models, games, and research tools.",
-    "stelle": 763,
+    "stelle": 764,
     "creato": "2026-09-12"
-   },
-   {
-    "nome": "muellerberndt/cadence",
-    "url": "https://github.com/muellerberndt/cadence",
-    "descrizione": "Cadence Neural Networks: brains that learn from live experience. System 1 by default: perception, memory, plasticity and action. Optional System 2 for self-observation and slow corrections.",
-    "stelle": 645,
-    "creato": "2026-09-07"
    },
    {
     "nome": "eust-w/opengeniemaster",
     "url": "https://github.com/eust-w/opengeniemaster",
     "descrizione": "Open-source embodied agent framework: execution, feedback, and continual improvement",
-    "stelle": 506,
+    "stelle": 507,
     "creato": "2026-10-27"
+   },
+   {
+    "nome": "ShutongLiang/Neural-State-OS",
+    "url": "https://github.com/ShutongLiang/Neural-State-OS",
+    "descrizione": "Calibrated internal-state modulation, readout, and neural observability for local dense language models.",
+    "stelle": 470,
+    "creato": "2026-11-14"
    }
   ]
  },
@@ -734,7 +734,7 @@
    "repo": "huggingface/transformers",
    "url": "https://github.com/huggingface/transformers",
    "descrizione": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-   "ultimo_push": "2026-11-30T17:02:53Z",
+   "ultimo_push": "2026-12-07T17:13:08Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -791,6 +791,10 @@
     {
      "data": "2026-11-30",
      "stelle": 169432
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 169698
     }
    ]
   },
@@ -798,7 +802,7 @@
    "repo": "vllm-project/vllm",
    "url": "https://github.com/vllm-project/vllm",
    "descrizione": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-   "ultimo_push": "2026-11-30T16:59:36Z",
+   "ultimo_push": "2026-12-07T16:56:24Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -855,6 +859,10 @@
     {
      "data": "2026-11-30",
      "stelle": 97909
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 98395
     }
    ]
   },
@@ -862,7 +870,7 @@
    "repo": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
    "descrizione": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "ultimo_push": "2026-11-29T18:03:39Z",
+   "ultimo_push": "2026-12-07T14:10:52Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -919,6 +927,10 @@
     {
      "data": "2026-11-30",
      "stelle": 188621
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 189482
     }
    ]
   },
@@ -926,7 +938,7 @@
    "repo": "langchain-ai/langgraph",
    "url": "https://github.com/langchain-ai/langgraph",
    "descrizione": "Build resilient agents.",
-   "ultimo_push": "2026-11-30T15:52:14Z",
+   "ultimo_push": "2026-12-07T14:57:45Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -983,6 +995,10 @@
     {
      "data": "2026-11-30",
      "stelle": 45620
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 45955
     }
    ]
   },
@@ -990,7 +1006,7 @@
    "repo": "run-llama/llama_index",
    "url": "https://github.com/run-llama/llama_index",
    "descrizione": "LlamaIndex is the document processing platform for AI",
-   "ultimo_push": "2026-11-26T17:46:19Z",
+   "ultimo_push": "2026-12-06T22:00:18Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -1047,6 +1063,10 @@
     {
      "data": "2026-11-30",
      "stelle": 53084
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 53179
     }
    ]
   },
@@ -1054,7 +1074,7 @@
    "repo": "modelcontextprotocol/servers",
    "url": "https://github.com/modelcontextprotocol/servers",
    "descrizione": "Model Context Protocol Reference Servers",
-   "ultimo_push": "2026-11-30T11:38:29Z",
+   "ultimo_push": "2026-12-05T09:05:23Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -1111,6 +1131,10 @@
     {
      "data": "2026-11-30",
      "stelle": 92377
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 92625
     }
    ]
   },
@@ -1118,7 +1142,7 @@
    "repo": "openai/openai-agents-python",
    "url": "https://github.com/openai/openai-agents-python",
    "descrizione": "A lightweight, powerful framework for multi-agent workflows",
-   "ultimo_push": "2026-11-30T07:32:26Z",
+   "ultimo_push": "2026-12-07T15:50:13Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -1175,6 +1199,10 @@
     {
      "data": "2026-11-30",
      "stelle": 30949
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 31078
     }
    ]
   },
@@ -1239,6 +1267,10 @@
     {
      "data": "2026-11-30",
      "stelle": 61963
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 61971
     }
    ]
   },
@@ -1246,7 +1278,7 @@
    "repo": "crewAIInc/crewAI",
    "url": "https://github.com/crewAIInc/crewAI",
    "descrizione": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-   "ultimo_push": "2026-11-30T14:37:10Z",
+   "ultimo_push": "2026-12-07T17:14:39Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -1303,6 +1335,10 @@
     {
      "data": "2026-11-30",
      "stelle": 61386
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 61611
     }
    ]
   },
@@ -1310,7 +1346,7 @@
    "repo": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
    "descrizione": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows ",
-   "ultimo_push": "2026-11-30T15:02:35Z",
+   "ultimo_push": "2026-12-06T20:30:27Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -1367,6 +1403,10 @@
     {
      "data": "2026-11-30",
      "stelle": 157612
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 158416
     }
    ]
   },
@@ -1374,7 +1414,7 @@
    "repo": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
    "descrizione": "LLM inference in C/C++",
-   "ultimo_push": "2026-11-30T16:16:34Z",
+   "ultimo_push": "2026-12-07T17:07:49Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -1431,14 +1471,18 @@
     {
      "data": "2026-11-30",
      "stelle": 136750
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 138031
     }
    ]
   },
   {
    "repo": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
-   "descrizione": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "ultimo_push": "2026-11-30T16:58:23Z",
+   "descrizione": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "ultimo_push": "2026-12-07T17:15:02Z",
    "storico": [
     {
      "data": "2026-10-15",
@@ -1495,6 +1539,10 @@
     {
      "data": "2026-11-30",
      "stelle": 80548
+    },
+    {
+     "data": "2026-12-07",
+     "stelle": 82005
     }
    ]
   }

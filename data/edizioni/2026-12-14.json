@@ -1,0 +1,348 @@
+{
+  "versione": 1,
+  "settimana": "2026-12-14",
+  "raccolti": "2026-12-14T23:00:57+00:00",
+  "precedente": "2026-12-07",
+  "porte": [
+    {
+      "id": "per-te",
+      "nome": "Per te",
+      "etichetta": "Su cosa formarti",
+      "titolo": [
+        {
+          "t": "MCP",
+          "em": true
+        },
+        {
+          "t": " entra tra le competenze da imparare ora"
+        },
+        {
+          "t": "; "
+        },
+        {
+          "t": "LLMOps",
+          "em": true
+        },
+        {
+          "t": " esce"
+        }
+      ],
+      "nota": "MCP: in Italia 2,9 annunci ogni 10mila, sotto soglia",
+      "meta": "Radar delle competenze su arXiv, GitHub e The Adzuna API · dati al 14 dic 2026",
+      "destinazione": {
+        "card": "competenze",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "arXiv",
+          "url": "https://arxiv.org",
+          "licenza": "metadati CC0"
+        },
+        {
+          "nome": "GitHub",
+          "url": "https://github.com",
+          "licenza": "termini d'uso di GitHub"
+        },
+        {
+          "nome": "The Adzuna API",
+          "url": "https://www.adzuna.co.uk",
+          "licenza": "termini d'uso di Adzuna"
+        }
+      ],
+      "cambiata": true
+    },
+    {
+      "id": "italia",
+      "nome": "Per la tua organizzazione",
+      "etichetta": "L'AI in Italia",
+      "titolo": [
+        {
+          "t": "16% delle imprese italiane",
+          "em": true
+        },
+        {
+          "t": " usa l'AI (UE: 20%)"
+        }
+      ],
+      "meta": "Eurostat · aggiornato il 15 giu 2026",
+      "destinazione": {
+        "card": "business",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+          "licenza": "riuso consentito citando la fonte"
+        }
+      ],
+      "cambiata": false
+    }
+  ],
+  "card": [
+    {
+      "id": "competenze",
+      "nome": "Competenze",
+      "testa": "per-te",
+      "cifra": "4",
+      "unita": "su 16",
+      "frase": "4 competenze su 16 da imparare ora: crescono più dell'AI e hanno almeno 3 annunci ogni 10mila.",
+      "destinazione": {
+        "card": "competenze",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "arXiv",
+          "url": "https://arxiv.org",
+          "licenza": "metadati CC0"
+        },
+        {
+          "nome": "GitHub",
+          "url": "https://github.com",
+          "licenza": "termini d'uso di GitHub"
+        },
+        {
+          "nome": "The Adzuna API",
+          "url": "https://www.adzuna.co.uk",
+          "licenza": "termini d'uso di Adzuna"
+        }
+      ],
+      "era": "La settimana scorsa: 4 competenze su 16 da imparare ora; RAG sta perdendo slancio (−10%) e può uscirne.",
+      "cambiata": true
+    },
+    {
+      "id": "modelli",
+      "nome": "Modelli e ricerca",
+      "testa": "per-te",
+      "cifra": "×4,7",
+      "unita": "all'anno",
+      "frase": "Quanto cresce il calcolo per addestrare i modelli più grandi, dal 2018.",
+      "destinazione": {
+        "card": "modelli",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "Epoch AI",
+          "url": "https://epoch.ai/data/ai-models",
+          "licenza": "CC BY 4.0"
+        }
+      ],
+      "era": null,
+      "cambiata": false
+    },
+    {
+      "id": "open",
+      "nome": "Open source",
+      "testa": "per-te",
+      "cifra": "42",
+      "unita": "su 100",
+      "frase": "Modelli di tendenza su Hugging Face di tipo «immagine e testo».",
+      "destinazione": {
+        "card": "open",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "Hugging Face",
+          "url": "https://huggingface.co/models?sort=trending",
+          "licenza": "termini d'uso di Hugging Face"
+        }
+      ],
+      "era": null,
+      "cambiata": false
+    },
+    {
+      "id": "notizie",
+      "nome": "Notizie",
+      "testa": "per-te",
+      "cifra": "61",
+      "unita": "",
+      "frase": "Notizie nei 7 giorni fino al 14 dic 2026, da 8 fonti.",
+      "destinazione": {
+        "card": "notizie",
+        "elemento": null
+      },
+      "fonti": [],
+      "era": null,
+      "cambiata": false
+    },
+    {
+      "id": "geopoliticai",
+      "nome": "GeopoliticAI",
+      "testa": "italia",
+      "cifra": "17,4",
+      "unita": "punti sotto gli USA",
+      "frase": "Capacità del miglior modello europeo, Mistral Large 4, nel 2026, anno in corso: 154,9 ECI. Gli USA arrivano a 172,4, la Cina a 160,9.",
+      "destinazione": {
+        "card": "geopoliticai",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "Epoch AI, Epoch Capabilities Index",
+          "url": "https://epoch.ai/eci",
+          "licenza": "CC BY 4.0"
+        }
+      ],
+      "era": "Era 18,4 punti sotto gli USA.",
+      "cambiata": true
+    },
+    {
+      "id": "business",
+      "nome": "Business",
+      "testa": "italia",
+      "cifra": "16",
+      "unita": "%",
+      "frase": "Imprese italiane che usano l'AI nel 2025. UE: 20%.",
+      "destinazione": {
+        "card": "business",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+          "licenza": "riuso consentito citando la fonte"
+        }
+      ],
+      "era": null,
+      "cambiata": false
+    },
+    {
+      "id": "persone",
+      "nome": "Persone e lavoro",
+      "testa": "italia",
+      "cifra": "30",
+      "unita": "%",
+      "frase": "Italiani che usano l'AI generativa. Mondo: 18%.",
+      "destinazione": {
+        "card": "persone",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "Microsoft (2026) – with minor processing by Our World in Data",
+          "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+          "licenza": "CC BY 4.0"
+        }
+      ],
+      "era": null,
+      "cambiata": false
+    },
+    {
+      "id": "norme",
+      "nome": "Norme",
+      "testa": "italia",
+      "cifra": "353",
+      "unita": "giorni",
+      "frase": "Alla prossima scadenza dell'AI Act, il 2 dic 2027: sistemi ad alto rischio (allegato III).",
+      "destinazione": {
+        "card": "norme",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "AI Act",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744",
+          "licenza": "testo ufficiale dell'UE"
+        }
+      ],
+      "era": null,
+      "cambiata": false
+    },
+    {
+      "id": "rapporti",
+      "nome": "Rapporti",
+      "testa": "italia",
+      "cifra": "Dicembre",
+      "unita": "2026",
+      "frase": "Prossimo rapporto previsto: State of Generative AI in the Enterprise.",
+      "destinazione": {
+        "card": "rapporti",
+        "elemento": null
+      },
+      "fonti": [
+        {
+          "nome": "State of Generative AI in the Enterprise, Menlo Ventures",
+          "url": "https://menlovc.com",
+          "licenza": "solo link e date previste"
+        }
+      ],
+      "era": null,
+      "cambiata": false
+    }
+  ],
+  "notizie": {
+    "totale": 61,
+    "periodo": "nei 7 giorni fino al 14 dic 2026",
+    "fonti": 8,
+    "regola": "Fino a 3 notizie per tema, le più recenti, senza ripetere una fonte nello stesso tema. Sono scelte da questa regola: non sono una classifica.",
+    "temi": [
+      {
+        "tema": "ricerca",
+        "nome": "Ricerca",
+        "voci": [
+          {
+            "titolo": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+            "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+            "data": "2026-12-14",
+            "fonte": "Hugging Face"
+          },
+          {
+            "titolo": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+            "link": "https://epoch.ai/data-insights/ai-data-center-build-times",
+            "data": "2026-12-14",
+            "fonte": "Epoch AI"
+          },
+          {
+            "titolo": "Easing power grid congestion",
+            "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+            "data": "2026-12-11",
+            "fonte": "Google DeepMind"
+          }
+        ]
+      },
+      {
+        "tema": "prodotti",
+        "nome": "Prodotti",
+        "voci": [
+          {
+            "titolo": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+            "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+            "data": "2026-12-14",
+            "fonte": "The Decoder"
+          },
+          {
+            "titolo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+            "link": "https://openai.com/index/norad-tracks-santa-2026",
+            "data": "2026-12-14",
+            "fonte": "OpenAI"
+          },
+          {
+            "titolo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+            "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+            "data": "2026-12-13",
+            "fonte": "Simon Willison"
+          }
+        ]
+      },
+      {
+        "tema": "business",
+        "nome": "Business",
+        "voci": [
+          {
+            "titolo": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+            "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+            "data": "2026-12-12",
+            "fonte": "Latent Space"
+          }
+        ]
+      }
+    ]
+  },
+  "fonti_non_aggiornate": [],
+  "correzioni": []
+}

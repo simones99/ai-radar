@@ -702,6 +702,79 @@
    }
   },
   {
+   "data": "2026-12-14",
+   "paese": "us",
+   "totale": 3001693,
+   "competenze": {
+    "agenti": 12880,
+    "coding-agenti": 1790,
+    "mcp": 3013,
+    "rag": 5926,
+    "valutazione": 1248,
+    "post-training": 103,
+    "context-engineering": 5532,
+    "sicurezza": 235,
+    "governance": 2210,
+    "dati-per-ai": 1839,
+    "text-to-sql": 182,
+    "vector-db": 4712,
+    "multimodale": 4261,
+    "llmops": 4131,
+    "modelli-locali": 63,
+    "robotica": 188
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
    "data": "2026-10-15",
    "paese": "gb",
    "totale": 455347,
@@ -1329,6 +1402,79 @@
     "llmops": 314,
     "modelli-locali": 3,
     "robotica": 8
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "paese": "gb",
+   "totale": 363507,
+   "competenze": {
+    "agenti": 840,
+    "coding-agenti": 184,
+    "mcp": 125,
+    "rag": 209,
+    "valutazione": 46,
+    "post-training": 13,
+    "context-engineering": 214,
+    "sicurezza": 7,
+    "governance": 174,
+    "dati-per-ai": 119,
+    "text-to-sql": 2,
+    "vector-db": 176,
+    "multimodale": 198,
+    "llmops": 272,
+    "modelli-locali": 6,
+    "robotica": 3
    },
    "query": {
     "agenti": {
@@ -2062,6 +2208,79 @@
    }
   },
   {
+   "data": "2026-12-14",
+   "paese": "de",
+   "totale": 685795,
+   "competenze": {
+    "agenti": 783,
+    "coding-agenti": 248,
+    "mcp": 65,
+    "rag": 169,
+    "valutazione": 21,
+    "post-training": 2,
+    "context-engineering": 930,
+    "sicurezza": 13,
+    "governance": 62,
+    "dati-per-ai": 27,
+    "text-to-sql": 2,
+    "vector-db": 68,
+    "multimodale": 818,
+    "llmops": 370,
+    "modelli-locali": 1,
+    "robotica": 14
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
    "data": "2026-10-15",
    "paese": "fr",
    "totale": 672161,
@@ -2742,6 +2961,79 @@
    }
   },
   {
+   "data": "2026-12-14",
+   "paese": "fr",
+   "totale": 604832,
+   "competenze": {
+    "agenti": 172,
+    "coding-agenti": 46,
+    "mcp": 60,
+    "rag": 99,
+    "valutazione": 12,
+    "post-training": 12,
+    "context-engineering": 213,
+    "sicurezza": 1,
+    "governance": 9,
+    "dati-per-ai": 10,
+    "text-to-sql": 16,
+    "vector-db": 27,
+    "multimodale": 518,
+    "llmops": 373,
+    "modelli-locali": 1,
+    "robotica": 3
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
    "data": "2026-10-15",
    "paese": "it",
    "totale": 139797,
@@ -3368,6 +3660,79 @@
     "multimodale": 24,
     "llmops": 71,
     "modelli-locali": 3,
+    "robotica": 1
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "paese": "it",
+   "totale": 90839,
+   "competenze": {
+    "agenti": 226,
+    "coding-agenti": 2,
+    "mcp": 19,
+    "rag": 49,
+    "valutazione": 11,
+    "post-training": 3,
+    "context-engineering": 81,
+    "sicurezza": 5,
+    "governance": 5,
+    "dati-per-ai": 5,
+    "text-to-sql": 3,
+    "vector-db": 35,
+    "multimodale": 18,
+    "llmops": 86,
+    "modelli-locali": 1,
     "robotica": 1
    },
    "query": {
@@ -4102,6 +4467,79 @@
    }
   },
   {
+   "data": "2026-12-14",
+   "paese": "es",
+   "totale": 161639,
+   "competenze": {
+    "agenti": 831,
+    "coding-agenti": 26,
+    "mcp": 218,
+    "rag": 303,
+    "valutazione": 41,
+    "post-training": 20,
+    "context-engineering": 502,
+    "sicurezza": 23,
+    "governance": 74,
+    "dati-per-ai": 170,
+    "text-to-sql": 25,
+    "vector-db": 259,
+    "multimodale": 417,
+    "llmops": 830,
+    "modelli-locali": 1,
+    "robotica": 6
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
    "data": "2026-10-15",
    "paese": "nl",
    "totale": 93462,
@@ -4727,6 +5165,79 @@
     "vector-db": 0,
     "multimodale": 47,
     "llmops": 58,
+    "modelli-locali": 2,
+    "robotica": 0
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "paese": "nl",
+   "totale": 358474,
+   "competenze": {
+    "agenti": 263,
+    "coding-agenti": 53,
+    "mcp": 22,
+    "rag": 46,
+    "valutazione": 3,
+    "post-training": 1,
+    "context-engineering": 146,
+    "sicurezza": 5,
+    "governance": 23,
+    "dati-per-ai": 17,
+    "text-to-sql": 1,
+    "vector-db": 5,
+    "multimodale": 77,
+    "llmops": 211,
     "modelli-locali": 2,
     "robotica": 0
    },
@@ -5408,6 +5919,79 @@
     "multimodale": 51,
     "llmops": 493,
     "modelli-locali": 2,
+    "robotica": 0
+   },
+   "query": {
+    "agenti": {
+     "what_phrase": "agentic AI"
+    },
+    "coding-agenti": {
+     "what_phrase": "coding agent"
+    },
+    "mcp": {
+     "what_phrase": "Model Context Protocol"
+    },
+    "rag": {
+     "what_phrase": "retrieval augmented generation"
+    },
+    "valutazione": {
+     "what_phrase": "LLM evaluation"
+    },
+    "post-training": {
+     "what_phrase": "LLM fine-tuning"
+    },
+    "context-engineering": {
+     "what_phrase": "prompt engineering"
+    },
+    "sicurezza": {
+     "what_phrase": "LLM security"
+    },
+    "governance": {
+     "what_phrase": "model governance"
+    },
+    "dati-per-ai": {
+     "what_phrase": "training data"
+    },
+    "text-to-sql": {
+     "what_phrase": "text-to-SQL"
+    },
+    "vector-db": {
+     "what_phrase": "vector database"
+    },
+    "multimodale": {
+     "what_phrase": "multimodal"
+    },
+    "llmops": {
+     "what_phrase": "MLOps"
+    },
+    "modelli-locali": {
+     "what_phrase": "on-device AI"
+    },
+    "robotica": {
+     "what_phrase": "robot learning"
+    }
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "paese": "pl",
+   "totale": 76731,
+   "competenze": {
+    "agenti": 551,
+    "coding-agenti": 9,
+    "mcp": 103,
+    "rag": 130,
+    "valutazione": 19,
+    "post-training": 5,
+    "context-engineering": 215,
+    "sicurezza": 5,
+    "governance": 16,
+    "dati-per-ai": 15,
+    "text-to-sql": 5,
+    "vector-db": 5,
+    "multimodale": 50,
+    "llmops": 397,
+    "modelli-locali": 1,
     "robotica": 0
    },
    "query": {

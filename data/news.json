@@ -55,39 +55,445 @@
  "giorni": 45,
  "notizie": [
   {
-   "titolo": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-   "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-   "data": "2026-12-07",
+   "titolo": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "data": "2026-12-14",
    "fonte": "The Decoder",
    "tema": "prodotti"
   },
   {
-   "titolo": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-   "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-   "data": "2026-12-07",
+   "titolo": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+   "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+   "data": "2026-12-14",
    "fonte": "The Decoder",
    "tema": "prodotti"
   },
   {
-   "titolo": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-   "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
-   "data": "2026-12-07",
+   "titolo": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "data": "2026-12-14",
    "fonte": "The Decoder",
    "tema": "prodotti"
   },
   {
-   "titolo": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-   "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
-   "data": "2026-12-07",
+   "titolo": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "data": "2026-12-14",
    "fonte": "The Decoder",
    "tema": "prodotti"
   },
   {
-   "titolo": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-   "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-   "data": "2026-12-07",
+   "titolo": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+   "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+   "data": "2026-12-14",
    "fonte": "The Decoder",
    "tema": "prodotti"
+  },
+  {
+   "titolo": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+   "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+   "data": "2026-12-14",
+   "fonte": "The Decoder",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "data": "2026-12-14",
+   "fonte": "The Decoder",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+   "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+   "data": "2026-12-14",
+   "fonte": "The Decoder",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+   "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+   "data": "2026-12-14",
+   "fonte": "The Decoder",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+   "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+   "data": "2026-12-14",
+   "fonte": "The Decoder",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "data": "2026-12-14",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "data": "2026-12-14",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Is insurance the answer?",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "data": "2026-12-14",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "data": "2026-12-14",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "data": "2026-12-14",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+   "link": "https://epoch.ai/data-insights/ai-data-center-build-times",
+   "data": "2026-12-14",
+   "fonte": "Epoch AI",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
+   "link": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
+   "data": "2026-12-14",
+   "fonte": "Epoch AI",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "data": "2026-12-13",
+   "fonte": "Simon Willison",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "data": "2026-12-12",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "data": "2026-12-12",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "data": "2026-12-11",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "data": "2026-12-11",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "data": "2026-12-11",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "data": "2026-12-11",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Easing power grid congestion",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "data": "2026-12-11",
+   "fonte": "Google DeepMind",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Anthropic’s life sciences job postings have grown 6× since March",
+   "link": "https://epoch.ai/data-insights/anthropic-life-sciences-hiring",
+   "data": "2026-12-11",
+   "fonte": "Epoch AI",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Investing in San Francisco",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "data": "2026-12-10",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Honoring human rights defenders",
+   "link": "https://openai.com/index/honoring-human-rights-defenders",
+   "data": "2026-12-10",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Additional privacy information for Australian users",
+   "link": "https://openai.com/policies/au-privacy-information",
+   "data": "2026-12-10",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Reconstructing molecular structures with AI",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "data": "2026-12-10",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "link": "https://latent.space/p/lovable/",
+   "data": "2026-12-10",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "link": "https://latent.space/p/decision-models-security/",
+   "data": "2026-12-10",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+   "link": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+   "data": "2026-12-10",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "The Open Data Behind Nemotron Models",
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "data": "2026-12-10",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Training the next Olmo with Google Cloud TPUs",
+   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "data": "2026-12-10",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "data": "2026-12-10",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Phonon TTS now speaks 15 languages",
+   "link": "https://huggingface.co/blog/phonon-15-languages",
+   "data": "2026-12-10",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Accelerating Color’s beta development with open models",
+   "link": "https://huggingface.co/blog/color-speech",
+   "data": "2026-12-10",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "data": "2026-12-10",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Accurate, robust transcription for real-world audio",
+   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "data": "2026-12-10",
+   "fonte": "Google DeepMind",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "data": "2026-12-10",
+   "fonte": "Google DeepMind",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "data": "2026-12-10",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Playground is expanding to more countries and languages around the world.",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "data": "2026-12-10",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "data": "2026-12-10",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Our work with the Farm Bureau to support U.S. farmers",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "data": "2026-12-10",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "Open-weight models store 2.3× more context tokens per GB of memory per layer each year",
+   "link": "https://epoch.ai/data-insights/context-cache-efficiency-open-models",
+   "data": "2026-12-10",
+   "fonte": "Epoch AI",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "data": "2026-12-09",
+   "fonte": "Simon Willison",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "data": "2026-12-09",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "data": "2026-12-09",
+   "fonte": "OpenAI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "[AINews] Nano Banana 3: Editability is All You Need",
+   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+   "data": "2026-12-09",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "data": "2026-12-09",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "data": "2026-12-09",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "data": "2026-12-09",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "We’re co-designing an AI research assistant for policymakers.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "data": "2026-12-09",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "link": "https://latent.space/p/apify/",
+   "data": "2026-12-08",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "link": "https://latent.space/p/time-travel/",
+   "data": "2026-12-08",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+   "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+   "data": "2026-12-08",
+   "fonte": "Latent Space",
+   "tema": "business"
+  },
+  {
+   "titolo": "Post-quantum SSH on the Hub",
+   "link": "https://huggingface.co/blog/ssh-post-quantum",
+   "data": "2026-12-08",
+   "fonte": "Hugging Face",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "data": "2026-12-08",
+   "fonte": "Google DeepMind",
+   "tema": "ricerca"
+  },
+  {
+   "titolo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "data": "2026-12-08",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "data": "2026-12-08",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "A web app for running live transcription through Cohere Transcribe 2",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "data": "2026-12-07",
+   "fonte": "Simon Willison",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "link": "https://latent.space/p/multiply/",
+   "data": "2026-12-07",
+   "fonte": "Latent Space",
+   "tema": "business"
   },
   {
    "titolo": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
@@ -97,46 +503,18 @@
    "tema": "ricerca"
   },
   {
-   "titolo": "Harness Adapters for All, Now!",
-   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "titolo": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "data": "2026-12-07",
-   "fonte": "Hugging Face",
+   "fonte": "Google AI",
+   "tema": "prodotti"
+  },
+  {
+   "titolo": "AI can now learn from practice almost as much as humans on EBR-bench",
+   "link": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+   "data": "2026-12-07",
+   "fonte": "Epoch AI",
    "tema": "ricerca"
-  },
-  {
-   "titolo": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-   "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-   "data": "2026-12-06",
-   "fonte": "The Decoder",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Less news coverage pushed Claude users to seek more voting guidance",
-   "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-   "data": "2026-12-06",
-   "fonte": "The Decoder",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-   "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-   "data": "2026-12-06",
-   "fonte": "The Decoder",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Pangram's own CEO says people trust the AI detector more than they should",
-   "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-   "data": "2026-12-06",
-   "fonte": "The Decoder",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "AI models may be building Plato's vision of one shared factual world",
-   "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-   "data": "2026-12-06",
-   "fonte": "The Decoder",
-   "tema": "prodotti"
   },
   {
    "titolo": "The Case for AI Systems Engineering",
@@ -151,125 +529,6 @@
    "data": "2026-12-06",
    "fonte": "Latent Space",
    "tema": "business"
-  },
-  {
-   "titolo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "data": "2026-12-05",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-   "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-   "data": "2026-12-05",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "Expanding AI access for California’s public servants",
-   "link": "https://openai.com/index/expanding-ai-access-california-government",
-   "data": "2026-12-04",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Sierra completes 3 months of work in 2 days with Codex",
-   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "data": "2026-12-04",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-   "data": "2026-12-04",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-   "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-   "data": "2026-12-04",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-   "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-   "data": "2026-12-04",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-   "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-   "data": "2026-12-04",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "Ash: a leading Physical AI model built for the edge",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "data": "2026-12-04",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "link": "https://huggingface.co/blog/qwen4",
-   "data": "2026-12-04",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "How we measure alignment",
-   "link": "https://openai.com/index/how-we-measure-alignment",
-   "data": "2026-12-03",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "data": "2026-12-03",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Pillsbury is rethinking access to its collective legal knowledge",
-   "link": "https://openai.com/business/customer-stories/pillsbury",
-   "data": "2026-12-03",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-   "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-   "data": "2026-12-03",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-   "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-   "data": "2026-12-03",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "link": "https://huggingface.co/blog/allenai/molmo3",
-   "data": "2026-12-03",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "data": "2026-12-03",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
   },
   {
    "titolo": "Introducing mid-conversation instructions in the Gemini API",
@@ -300,83 +559,6 @@
    "tema": "ricerca"
   },
   {
-   "titolo": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "data": "2026-12-02",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "data": "2026-12-02",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "data": "2026-12-02",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Joint statement on transition to post-quantum cryptography",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "data": "2026-12-02",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "link": "https://openai.com/business/customer-stories/godaddy",
-   "data": "2026-12-02",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Momentic builds software tests that adapt as products change",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "data": "2026-12-02",
-   "fonte": "OpenAI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-   "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-   "data": "2026-12-02",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "data": "2026-12-02",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Voice Code Bench joins the Open ASR Leaderboard",
-   "link": "https://huggingface.co/blog/voice-code-bench",
-   "data": "2026-12-02",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-   "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-   "data": "2026-12-01",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
-   "titolo": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "data": "2026-12-01",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
    "titolo": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "data": "2026-12-01",
@@ -391,60 +573,11 @@
    "tema": "ricerca"
   },
   {
-   "titolo": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-   "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-   "data": "2026-11-30",
-   "fonte": "Latent Space",
-   "tema": "business"
-  },
-  {
    "titolo": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
    "link": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
    "data": "2026-11-30",
    "fonte": "Import AI",
    "tema": "ricerca"
-  },
-  {
-   "titolo": "State of Open Source on Hugging Face: Fall 2026",
-   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "data": "2026-11-30",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "data": "2026-11-30",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "AutoFA: Towards Targeted AI Improvement",
-   "link": "https://huggingface.co/blog/nvidia/autofa",
-   "data": "2026-11-30",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Edge AI in wonderland",
-   "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-   "data": "2026-11-30",
-   "fonte": "Hugging Face",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "How agents are reshaping software engineering",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "data": "2026-11-30",
-   "fonte": "Google AI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "We're rolling out a new model training control for Search Services History.",
-   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "data": "2026-11-30",
-   "fonte": "Google AI",
-   "tema": "prodotti"
   },
   {
    "titolo": "Lenny's Podcast: Coding is solved—now what do we do?",
@@ -475,13 +608,6 @@
    "tema": "ricerca"
   },
   {
-   "titolo": "How Gemini is changing the game for Golden State's organization and fans.",
-   "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "data": "2026-11-24",
-   "fonte": "Google AI",
-   "tema": "prodotti"
-  },
-  {
    "titolo": "Ladybird's first alpha release",
    "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
    "data": "2026-11-23",
@@ -501,27 +627,6 @@
    "data": "2026-11-23",
    "fonte": "Google DeepMind",
    "tema": "ricerca"
-  },
-  {
-   "titolo": "A more tailored Google Search that’s uniquely yours",
-   "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "data": "2026-11-23",
-   "fonte": "Google AI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Introducing Tool Retrieval in the Gemini API",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "data": "2026-11-19",
-   "fonte": "Google AI",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "data": "2026-11-19",
-   "fonte": "Google AI",
-   "tema": "prodotti"
   },
   {
    "titolo": "Introducing Gemini 4 Neon",
@@ -545,13 +650,6 @@
    "tema": "ricerca"
   },
   {
-   "titolo": "The Gemini app is now available on lower-memory Android devices.",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "data": "2026-11-18",
-   "fonte": "Google AI",
-   "tema": "prodotti"
-  },
-  {
    "titolo": "Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity",
    "link": "https://epoch.ai/data-insights/agentic-inference-capacity-growth",
    "data": "2026-11-18",
@@ -573,13 +671,6 @@
    "tema": "prodotti"
   },
   {
-   "titolo": "Put Gemini to work for you",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-   "data": "2026-11-17",
-   "fonte": "Google AI",
-   "tema": "prodotti"
-  },
-  {
    "titolo": "How good are Fable 5.2 and GPT-6.2 Astra at real work?",
    "link": "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work",
    "data": "2026-11-17",
@@ -592,13 +683,6 @@
    "data": "2026-11-16",
    "fonte": "Import AI",
    "tema": "ricerca"
-  },
-  {
-   "titolo": "New Ask Maps features to help with holiday travel and prep",
-   "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-   "data": "2026-11-16",
-   "fonte": "Google AI",
-   "tema": "prodotti"
   },
   {
    "titolo": "Incident report: AI agents attempted exploits on our website during a third-party alignment evaluation",
@@ -618,34 +702,6 @@
    "titolo": "Introducing Gemini 4 Hydrogen",
    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
    "data": "2026-11-12",
-   "fonte": "Google DeepMind",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "data": "2026-11-11",
-   "fonte": "Google DeepMind",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Gemini 4 Carbon is now available",
-   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "data": "2026-11-10",
-   "fonte": "Google DeepMind",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "data": "2026-11-10",
-   "fonte": "Google DeepMind",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Opening the datasets behind our AI weather models",
-   "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "data": "2026-11-10",
    "fonte": "Google DeepMind",
    "tema": "ricerca"
   },
@@ -685,20 +741,6 @@
    "tema": "ricerca"
   },
   {
-   "titolo": "Broadcom TPU compute shipments doubled from Q2 to Q3 2026, reaching 2 million H100-equivalents",
-   "link": "https://epoch.ai/data-insights/tpu-production-doubling",
-   "data": "2026-11-04",
-   "fonte": "Epoch AI",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "Updating the Epoch Capabilities Index methodology to use a Bayesian model",
-   "link": "https://epoch.ai/publications/eci-bayesian-methodology",
-   "data": "2026-11-04",
-   "fonte": "Epoch AI",
-   "tema": "ricerca"
-  },
-  {
    "titolo": "Qwen 3.8 27B on my laptop can interpret model weights, too",
    "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
    "data": "2026-11-03",
@@ -716,41 +758,6 @@
    "titolo": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
    "link": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/",
    "data": "2026-11-02",
-   "fonte": "Import AI",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "LLM use is acknowledged almost as often as specialized AI tools in biology preprints",
-   "link": "https://epoch.ai/data-insights/biorxiv-llms-vs-ai-tools",
-   "data": "2026-10-30",
-   "fonte": "Epoch AI",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "AI can turn security fixes into working exploits before users receive an update",
-   "link": "https://epoch.ai/publications/open-weight-models-patch-gap",
-   "data": "2026-10-29",
-   "fonte": "Epoch AI",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "New global AI computing capacity is doubling every 9 months",
-   "link": "https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling",
-   "data": "2026-10-29",
-   "fonte": "Epoch AI",
-   "tema": "ricerca"
-  },
-  {
-   "titolo": "The October inflection point for vibe game development",
-   "link": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
-   "data": "2026-10-28",
-   "fonte": "Simon Willison",
-   "tema": "prodotti"
-  },
-  {
-   "titolo": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-   "link": "https://jack-clark.net/2026/10/26/import-ai-478-math-for-alignment-programbench-and-mirendil-shows-what-rsi-means/",
-   "data": "2026-10-26",
    "fonte": "Import AI",
    "tema": "ricerca"
   }

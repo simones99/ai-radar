@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "siti": {
   "Colossus 2": {
    "lat": 34.98933,
@@ -11,14 +11,14 @@
    "lon": -99.78561,
    "posizione": "epoch"
   },
+  "Meta Prometheus": {
+   "lat": 40.08801,
+   "lon": -82.73949,
+   "posizione": "epoch"
+  },
   "Anthropic-Amazon New Carlisle": {
    "lat": 41.67936,
    "lon": -86.47123,
-   "posizione": "epoch"
-  },
-  "Meta Prometheus": {
-   "lat": 40.08778,
-   "lon": -82.74276,
    "posizione": "epoch"
   },
   "Microsoft Fairwater Atlanta": {
@@ -137,8 +137,8 @@
    "posizione": "epoch"
   },
   "Meta Temple": {
-   "lat": 31.13095,
-   "lon": -97.36672,
+   "lat": 31.13107,
+   "lon": -97.36658,
    "posizione": "epoch"
   },
   "AWS New Albany": {
@@ -148,7 +148,7 @@
   },
   "Google Omaha": {
    "lat": 41.34173,
-   "lon": -96.08888,
+   "lon": -96.09084,
    "posizione": "epoch"
   },
   "Google Lincoln": {
@@ -222,8 +222,8 @@
    "posizione": "epoch"
   },
   "Google Midlothian": {
-   "lat": 32.44248,
-   "lon": -97.06137,
+   "lat": 32.44197,
+   "lon": -97.06269,
    "posizione": "epoch"
   },
   "Google Storey County": {
@@ -287,8 +287,8 @@
    "posizione": "epoch"
   },
   "Oracle Batam": {
-   "lat": 1.18829,
-   "lon": 104.10497,
+   "lat": 1.18833,
+   "lon": 104.10475,
    "posizione": "epoch"
   },
   "AWS Berwick": {
@@ -462,8 +462,8 @@
    "posizione": "epoch"
   },
   "Microsoft Narvik Norway": {
-   "lat": 68.57628,
-   "lon": 17.59633,
+   "lat": 68.57714,
+   "lon": 17.58711,
    "posizione": "epoch"
   },
   "OpenAI Stargate Lordstown": {
@@ -482,8 +482,8 @@
    "posizione": "epoch"
   },
   "OpenAI Stargate New Mexico": {
-   "lat": 31.82032,
-   "lon": -106.68427,
+   "lat": 31.81768,
+   "lon": -106.66795,
    "posizione": "epoch"
   },
   "OpenAI Stargate Shackelford": {

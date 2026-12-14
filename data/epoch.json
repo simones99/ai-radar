@@ -3844,6 +3844,15 @@
    "open": true
   },
   {
+   "m": "Beam 1.0",
+   "o": "Reflection",
+   "d": "2026-10-05",
+   "c": 3.2844e+24,
+   "f": false,
+   "a": "USA",
+   "open": true
+  },
+  {
    "m": "Mistral Large 4",
    "o": "Mistral AI",
    "d": "2026-10-06",
@@ -4143,7 +4152,7 @@
   {
    "anno": 2026,
    "area": "USA",
-   "n": 60
+   "n": 61
   },
   {
    "anno": 2026,
@@ -4219,8 +4228,8 @@
   },
   {
    "anno": 2026,
-   "aperti": 37,
-   "totale": 104
+   "aperti": 38,
+   "totale": 105
   }
  ],
  "recenti": [
@@ -4313,5 +4322,5 @@
  "fonte": "Epoch AI, Data on AI Models (CC BY 4.0)",
  "url": "https://epoch.ai/data/ai-models",
  "file": "https://epoch.ai/data/notable_ai_models.csv",
- "modelli": 1103
+ "modelli": 1104
 }
